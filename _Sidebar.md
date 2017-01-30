@@ -1,3 +1,5 @@
+* [[Important: DO'S and DON'TS]]
+
 **Intro**
 * [[Demo]]
 * [[Download]]
@@ -5,7 +7,7 @@
 * [[Requirements]]
 * [[NGINX server config]]
 
-**Getting started**
+**Quick start**
 * [[Logging in for the first time]]
 * [[Change default password]]
 * [[Change default login URL ]]
