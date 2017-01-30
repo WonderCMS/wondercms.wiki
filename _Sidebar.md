@@ -1,3 +1,3 @@
 **Intro**
-* [[How to install WonderCMS]]
+* [[One step install]]
 * [[Requirements]]
