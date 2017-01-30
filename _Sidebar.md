@@ -1,3 +1,2 @@
-**Intro**
-* [[One step install]]
+**Intro** * [[One step install]]
 * [[Requirements]]
