@@ -12,3 +12,8 @@
 
 **Features**
 * [[One click update]]
+* [[Optional: functions.php file]]
+
+**Troubleshooting**
+* [[500 internal server error]]
+* [[Login URL doesn't work on local setup]]
