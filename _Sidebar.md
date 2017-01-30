@@ -17,6 +17,7 @@
 * [[Change default password]]
 * [[Change default login URL]]
 * [[Create a theme in 8 easy steps]]
+* [[Create new editable areas]]
 
 ***
 
