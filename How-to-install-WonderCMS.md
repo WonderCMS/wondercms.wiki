@@ -1,1 +1,0 @@
-#### Unzip and upload the files anywhere on your server.
