@@ -1,4 +1,3 @@
-## Changing password
 1. Login to your WonderCMS website.
 2. Open the settings panel.
 3. Scroll down to find the password fields.
