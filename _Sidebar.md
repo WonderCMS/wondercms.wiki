@@ -7,8 +7,8 @@
 * [[Requirements]]
 * [[NGINX server config]]
 
-**Quick start**
-* [[Logging in for the first time]]
+**How to**
+* [[First login]]
 * [[Change default password]]
 * [[Change default login URL ]]
 
