@@ -1,6 +1,14 @@
-### Smaller updates: only index.php gets updated.
-### In bigger milestones: default theme.php and default style.css gets updates.
+## One click updater
+- when there's a new version of WonderCMS you'll see an update button as shown [here](https://www.wondercms.com/WonderCMS-update-screenshot.png)
 
+### In smaller updates, the update button will update your
+- index.php
+
+### In bigger updates and milestones, the update button will update your
+- default theme.php
+- default style.css
+
+***
 **NOTE 1: Backup your index.php if you've made changes to it.**
 ***
 **NOTE 2: Copy and rename the default theme folder if you've made changes to your theme.**
