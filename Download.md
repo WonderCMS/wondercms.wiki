@@ -1,1 +1,3 @@
-Visiting https://www.wondercms.com/latest will download the latest ZIP file from GitHub https://github.com/robiso/wondercms/releases
+https://www.wondercms.com/latest
+
+Above link downloads the latest ZIP file from GitHub https://github.com/robiso/wondercms/releases.
