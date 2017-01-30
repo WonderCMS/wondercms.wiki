@@ -5,7 +5,7 @@
 5. Bookmark your new login URL.
 
 ### Why changing the default login URL is important
-- changing your default login URL gives attackers less chances at using the [brute force attack](https://en.wikipedia.org/wiki/Brute-force_attack) against your website.
+Changing your default login URL gives attackers less chances at using the [brute force attack](https://en.wikipedia.org/wiki/Brute-force_attack) against your website.
 
 ***
 **NOTE 1: The login URL field is case sensitive**.
