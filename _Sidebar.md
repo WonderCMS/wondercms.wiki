@@ -1,3 +1,8 @@
+
+* [[Important: DO'S and DON'TS]]
+
+***
+
 **Intro**
 * [[Demo]]
 * [[Download]]
@@ -12,9 +17,6 @@
 * [[Change default password]]
 * [[Change default login URL]]
 * [[Create a theme in 8 easy steps]]
-
-***
-* [[Important: DO'S and DON'TS]]
 
 ***
 
