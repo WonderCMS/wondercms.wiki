@@ -1,18 +1,17 @@
-## One click updater
-- when there's a new version of WonderCMS you'll see an update button as shown [here](https://www.wondercms.com/WonderCMS-update-screenshot.png)
+When there's a new version of WonderCMS, an update button will appear above your settings panel. An example is shown [here](https://www.wondercms.com/WonderCMS-update-screenshot.png).
 
 ### How it works
-- we compare the version in your index.php with the latest version file on GitHub and accordingly show the update button
+Once you're logged into your WonderCMS website, a comparison between the version in your index.php and the latest [version file](https://github.com/robiso/wondercms/blob/master/version) on GitHub is made. If those two versions are different, the update button will appear as shown in the screenshot above.
 
-### In smaller updates, the update button will update your
-- index.php
-
-### In bigger updates and milestones, the update button will update your
-- default theme.php
-- default style.css
+### What gets updated
+- index.php (always)
+- default theme.php (in bigger milestones)
+- default style.css (in bigger milestones)
 
 ***
-**NOTE 1: Backup your index.php if you've made changes to it.**
+**NOTE 1: Backup your index.php if you've made changes to it. This prevents any changes you've made from being overwritten.**
 ***
-**NOTE 2: Copy and rename the default theme folder if you've made changes to your theme.**
+**NOTE 2: Copy and rename or backup the default theme folder if you've made changes to it.**
+***
+**NOTE 3: If you've made changes to your WonderCMS installation and don't wish to update it, you can simply change the version in your index.php to match with the latest [version number](https://github.com/robiso/wondercms/blob/master/version).**
 ***
