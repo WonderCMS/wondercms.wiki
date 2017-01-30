@@ -1,0 +1,1 @@
+<img src="https://www.wondercms.com/WonderCMS-banner.png" alt="WonderCMS explainer" />
