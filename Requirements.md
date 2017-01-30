@@ -1,1 +1,1 @@
-### PHP version 5.5 or greater and support for htaccess
+## PHP version 5.5 or greater and support for htaccess.
