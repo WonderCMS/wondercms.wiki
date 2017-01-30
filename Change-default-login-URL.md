@@ -9,7 +9,7 @@
 - changing your default login URL gives attackers less chances at using the [brute force attack](https://en.wikipedia.org/wiki/Brute-force_attack) against your website.
 
 ***
-**NOTE1: The login URL field is case sensitive**.
+**NOTE 1: The login URL field is case sensitive**.
 ***
 **NOTE 2: When the default login URL is changed, WonderCMS automatically hides the login link from the footer of your website - it's very important that you bookmark your new login URL.**
 ***
