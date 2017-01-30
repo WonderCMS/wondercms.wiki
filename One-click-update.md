@@ -11,7 +11,7 @@ Once you're logged into your WonderCMS website, a comparison between the version
 ***
 **NOTE 1: Backup your index.php if you've made changes to it. This prevents any changes you've made from being overwritten.**
 ***
-**NOTE 2: Copy and rename or backup the default theme folder if you've made changes to it.**
+**NOTE 2: Copy and rename or backup the default theme folder if you've made changes to theme.php or style.css.**
 ***
-**NOTE 3: If you've made changes to your WonderCMS installation and don't wish to update it, you can simply change the version in your index.php to match with the latest [version number](https://github.com/robiso/wondercms/blob/master/version).**
+**NOTE 3: If you've made changes to index.php and don't wish for it to be updated, you can simply change the version in your index.php to match with the latest [version number](https://github.com/robiso/wondercms/blob/master/version). This step would have to be repeated each time there is a new version of WonderCMS. You could also remove the upgrade functionality.**
 ***
