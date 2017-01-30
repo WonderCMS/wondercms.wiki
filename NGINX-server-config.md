@@ -12,7 +12,7 @@ Paste the below code into your NGINX server config.
 	`}`
 `}`
 
-The code above replicates Apache's htaccess functionality with your server config (since NGINX doesn't have the "traditional" htaccess file, this is necessary).
+The code above replicates Apache's htaccess functionality with the power of your NGINX server config. Since NGINX doesn't have the "traditional" htaccess file, this is necessary to make WonderCMS work properly.
 
 ***
 **NOTE: The code above is required to deny access to database.js and make clean URL's which are SEO friendly.**
