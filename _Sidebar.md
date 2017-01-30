@@ -1,5 +1,5 @@
 
-* [[Important: DO'S and DON'TS]]
+* [[Simple DO'S and DON'TS]]
 
 ***
 
