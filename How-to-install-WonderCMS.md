@@ -1,1 +1,1 @@
-#### unzip and upload the files anywhere on your server
+#### Unzip and upload the files anywhere on your server.
