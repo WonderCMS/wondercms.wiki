@@ -1,1 +1,3 @@
-To run WonderCMS on your server or hosting package PHP 5.5 or greater and support for htaccess is required.
+WonderCMS requires PHP 5.5 or greater and support for htaccess.
+
+To run WonderCMS on NGINX - [editing server config is required as shown here](https://github.com/robiso/wondercms/wiki/NGINX-server-config).
