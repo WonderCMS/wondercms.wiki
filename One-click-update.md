@@ -1,6 +1,9 @@
 ## One click updater
 - when there's a new version of WonderCMS you'll see an update button as shown [here](https://www.wondercms.com/WonderCMS-update-screenshot.png)
 
+### How it works
+- we compare the version in your index.php with the latest version file on GitHub and accordingly show the update button
+
 ### In smaller updates, the update button will update your
 - index.php
 
