@@ -1,0 +1,1 @@
+If this error occurs, correct file permissions to 644 and folder permissions to 755.
