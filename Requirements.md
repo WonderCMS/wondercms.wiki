@@ -1,1 +1,1 @@
-## PHP version 5.5 or greater and support for htaccess.
+To run WonderCMS on your server or hosting package PHP 5.5 or greater and support for htaccess is required.
