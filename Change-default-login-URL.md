@@ -11,5 +11,5 @@
 ***
 **NOTE 1: The login URL field is case sensitive**.
 ***
-**NOTE 2: When the default login URL is changed, WonderCMS automatically hides the login link from the footer of your website - it's very important that you bookmark your new login URL.**
+**NOTE 2: Once the default login URL is changed, WonderCMS automatically hides the login link from the footer - that's why it's important that you bookmark your new login URL.**
 ***
