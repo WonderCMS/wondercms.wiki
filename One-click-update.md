@@ -1,8 +1,5 @@
-### In smaller updates
-- index.php
+### Smaller updates: only index.php gets updated.
+### In bigger milestones: default theme.php and default style.css gets updates.
 
-### In bigger milestones
-- default theme.php
-- default style.css
-
-**WARNING: Backup your index.php and rename the default theme folder if you don't want it updated/overwritten.**
+**NOTE 1: Backup your index.php if you've made changes to it.**
+**NOTE 2: Copy and rename the default theme folder if you've made changes to your theme.
