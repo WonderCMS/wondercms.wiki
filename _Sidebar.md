@@ -13,7 +13,7 @@
 ***
 
 **How to**
-* [[First login]]
+* [[Login]]
 * [[Change default password]]
 * [[Change default login URL]]
 * [[Create theme in 8 easy steps]]
