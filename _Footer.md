@@ -1,6 +1,4 @@
 
 ***
-Need help? Check the [WonderCMS Community] (https://www.wondercms.com/forum).
-***
-[WonderCMS Twitter](https://twitter.com/WonderCMS)
+Docs not enough? Check the [WonderCMS community] (https://www.wondercms.com/forum) or [Twitter](https://twitter.com/WonderCMS).
 ***
