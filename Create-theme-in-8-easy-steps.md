@@ -2,13 +2,15 @@
 1. Every theme needs to have its own folder. For this example we'll use new-theme.
 2. Your new-theme folder needs to be in the themes folder.
 3. Your new-theme folder needs two files - theme.php and style.css.
- - theme.php -> theme layout and a few simple tags that make WonderCMS work (explained below - line by line)
+ - theme.php -> theme layout and a few simple tags that make WonderCMS work **(explained below - line by line)**
  - style.css -> CSS styling for the theme -> has to be in its own css folder
  - optional [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
 
 
-### 1. Code between your `<head> </head>` tag (theme.php)
+### 1. Starting with a simple few tags between your `<head> </head>` in theme.php
 ```
+<html>
+<head>
 	<meta charset="UTF-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,6 +20,7 @@
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 	<link rel="stylesheet" href="<?=wCMS::asset('css/style.css')?>">
 	<?=wCMS::css()?>
+</head>
 ```
 > Explanation
 >  - `<meta charset="UTF-8">` ensures proper character set
@@ -32,8 +35,9 @@
 >  - `<?=wCMS::css()?>` includes the admin settings panel CSS
 
 
-### 2. Right after starting the `<body>` tag
+### 2. Right after starting `<body>`.
 ```
+<body>
 	<?=wCMS::displayMessages()?>
 	<?=wCMS::settings()?>
 ```
@@ -75,12 +79,14 @@
 >  - `<?=wCMS::footer()?>` also returns your login link, but if your login URL is set to default (loginURL) - which is not recommended.
 
 
-### 8. Before the end of your `</body>` tag
+### 8. Additional scripts before closing the `</body>`
 ```
 	<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
 	<script src="https://cdn.jsdelivr.net/jquery.autosize/3.0.17/autosize.min.js"></script>
 	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
 	<?=wCMS::js()?>
+</body>
+</html>
 ```
 > - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>` includes minimized jQuery
 > - `<script src="https://cdn.jsdelivr.net/jquery.autosize/3.0.17/autosize.min.js"></script>` includes AutoSize which enables textareas to change it's height automatically as you're editing content
