@@ -1,1 +1,8 @@
-<img src="https://www.wondercms.com/WonderCMS-intro.png?v=1" alt="WonderCMS short intro" />
+## WonderCMS documentation
+Use the quick links to your right and start reading up on WonderCMS.
+
+***
+
+Need support? Check out the [WonderCMS community] (https://www.wondercms.com/forum).
+
+***
