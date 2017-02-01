@@ -4,9 +4,9 @@ When there's a new version of WonderCMS, an update button will appear above your
 Once you're logged into your WonderCMS website, a comparison between the version stated in your index.php and the latest [version file](https://github.com/robiso/wondercms/blob/master/version) on GitHub is made. If those two versions are different, the update button will appear as shown in the screenshot above.
 
 ### What gets updated
-- index.php (always)
-- default theme.php (in bigger milestones)
-- default style.css (in bigger milestones)
+- index.php
+- default theme.php 
+- default style.css
 
 ***
 **NOTE 1: Backup your index.php if you've made changes to it. This prevents any changes you've made from being overwritten.**
