@@ -1,6 +1,6 @@
 Solution posted by @vemman below.
 
-> On windows machines admin url is malformed
+> On windows machines the URLs are malformed
 > Instead of http://localhost/works/wondercms/loginURL I get http://localhostd/Works/wondercms/loginURL
 > 
 > I believe even if my work was inside apache's htdocs, I will still see the drive letter
