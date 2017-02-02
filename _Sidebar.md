@@ -29,7 +29,7 @@
 
 **Troubleshooting**
 * [[500 internal server error]]
-* [[Login URL doesn't work on local setup]]
+* [[URLs mailformed on Windows IIS]]
 
 ***
 
