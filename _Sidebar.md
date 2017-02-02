@@ -1,8 +1,3 @@
-
-* [[Simple DO'S and DON'TS]]
-
-***
-
 **Intro**
 * [[Demo]]
 * [[Download]]
