@@ -7,5 +7,5 @@ Use any of the solutions below to create a page that is not visible in the menu/
 
 ## Solution #2 - faster
 1. Type out the page in your URL bar as shown in the example below.
-- Example: visit http://exampleWonderCMSwebsite.com/**enterNewPageNameHere** and create some content. Your page is created, but not visible in the menu.
+- Example: visit exampleWonderCMSwebsite.com/**enterNewPageNameHere** and create some content. Your page is created, but not visible in the menu.
 
