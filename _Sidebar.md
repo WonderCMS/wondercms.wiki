@@ -11,6 +11,7 @@
 * [[Login]]
 * [[Change default password]]
 * [[Change default login URL]]
+* [[Backup all files]]
 * [[Create theme in 8 easy steps]]
 * [[Hide page from menu]]
 * [[Create new editable areas]]
