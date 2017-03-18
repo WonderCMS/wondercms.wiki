@@ -14,9 +14,9 @@
 	<meta charset="UTF-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title><?=$siteTitle?> - <?=$title?></title>
-	<meta name="description" content="<?=$description?>">
-	<meta name="keywords" content="<?=$keywords?>">
+	<title><?=wCMS::get('config','siteTitle')?> - <?=wCMS::page('title')?></title>
+	<meta name="description" content="<?=wCMS::page('description')?>">
+	<meta name="keywords" content="<?=wCMS::page('keywords')?>">
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 	<link rel="stylesheet" href="<?=wCMS::asset('css/style.css')?>">
 	<?=wCMS::css()?>
@@ -26,10 +26,10 @@
 >  - `<meta charset="UTF-8">` ensures proper character set
 >  - `<meta http-equiv="X-UA-Compatible" content="IE=edge">` ensures proper mobile responsiveness
 >  - `<meta name="viewport" content="width=device-width, initial-scale=1">` ensures proper mobile responsiveness 
->  - `<?=$siteTitle?>` displays main website title
->  - `<?=$title?>` displays current page title
->  - `<?=$description?>` displays current page description
->  - `<?=$keywords?>` displays current page keywords
+>  - `<?=wCMS::get('config','siteTitle')?>` displays main website title
+>  - `<?=wCMS::page('title')?>` displays current page title
+>  - `<?=wCMS::page('description')?>` displays current page description
+>  - `<?=wCMS::page('keywords')?>` displays current page keywords
 >  - `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">` includes minimized Bootstrap CSS
 >  - `<link rel="stylesheet" href="<?=wCMS::asset('css/style.css')?>">` includes your style.css
 >  - `<?=wCMS::css()?>` includes the admin settings panel CSS
@@ -38,38 +38,38 @@
 ### 2. Right after starting `<body>`.
 ```
 <body>
-	<?=wCMS::displayMessages()?>
+	<?=wCMS::alerts()?>
 	<?=wCMS::settings()?>
 ```
->  - `<?=wCMS::displayMessages()?>` displays messages such as updates, changing the default login URL and default password
->  - `<?=wCMS::settings()?>` displays the admin settings panel
+>  - `<?=wCMS::alerts()?>` displays messages such as updates, changing the default login URL and default password
+>  - `<?=wCMS::settings()?>` displays the admin settings panel once you're logged in
 
 
 ### 3. Menu / navigation
 ```
-	<?=wCMS::navigation()?>
+	<?=wCMS::menu()?>
 ```
->  - `<?=wCMS::navigation()?>` returns each menu item as list item `<li><a href="//example.com/home">home</a></li>`
+>  - `<?=wCMS::menu()?>` returns each menu item as list item `<li><a href="//example.com/home">home</a></li>`
 >  - WonderCMS automatically assigns id="active" to the current active page for easier styling (example `<li><a href="//example.com/home" id="active">home</a></li>`)
 
 
 ### 4. Main website title
 ```
-	<?=$siteTitle?>
+	<?=wCMS::get('config','siteTitle')?>
 ```
->  - `<?=$siteTitle?>` returns the main website title
+>  - `<?=wCMS::get('config','siteTitle')?>` returns the main website title
 
 ### 5. Main editable area
 ```
-	<?=$content?>
+	<?=wCMS::page('content')?>
 ```
->  - `<?=$content?>` returns the content for current page
+>  - `<?=wCMS::page('content')?>` returns the content for current page
 
 ### 6. Extra editable area
 ```
-	<?=$subside?>
+	<?=wCMS::block('subside')?>
 ```
->  - `<?=$subside?>` returns the static content and is visible on all pages
+>  - `<?=wCMS::block('subside')?>` returns the static content and is visible on all pages
 
 ### 7. Footer 
 ```
