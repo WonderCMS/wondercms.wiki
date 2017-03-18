@@ -35,7 +35,7 @@
 >  - `<?=wCMS::css()?>` includes the admin settings panel CSS
 
 
-### 2. Right after starting `<body>`.
+### 2. Right after starting `<body>`
 ```
 <body>
 	<?=wCMS::alerts()?>
