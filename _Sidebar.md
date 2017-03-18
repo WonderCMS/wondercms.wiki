@@ -27,6 +27,7 @@
 
 **Theme**
 * [[Theme elements]]
+* [[Add favicon]]
 
 ***
 
