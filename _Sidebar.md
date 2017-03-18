@@ -1,4 +1,5 @@
 **Intro**
+* [[Home]]
 * [[Demo]]
 * [[Download]]
 * [[One step install]]
