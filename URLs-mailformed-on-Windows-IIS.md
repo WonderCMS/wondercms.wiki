@@ -12,9 +12,11 @@ Solution posted by @vemman below.
 > My Solution
 > 
 > I replaced INC_ROOT in function url with this dirname($_SERVER['SCRIPT_NAME'])
-> 
-> public static function url($location = null) { return (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on' ? > 'https://' : 'http://').$_SERVER['HTTP_HOST'].str_replace($_SERVER['DOCUMENT_ROOT'], '', str_replace('\\', '/', > INC_ROOT))."/{$location}"; }
+> So replace your function url" with the bottom one
 
-So the final public static function url would look like:
-
-`public static function url($location = null) { return (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on' ? > 'https://' : 'http://').$_SERVER['HTTP_HOST'].str_replace($_SERVER['DOCUMENT_ROOT'], '', str_replace('\', '/', > dirname($_SERVER['SCRIPT_NAME'])))."/{$location}"; }`
+`public static function url($location = null)
+ { return (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on' ? 
+            'https://' : 
+            'http://').$_SERVER['HTTP_HOST'].str_replace($_SERVER['DOCUMENT_ROOT'], '', 
+                           str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME']) ) )."/{$location}"; 
+  }`
