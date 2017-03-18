@@ -12,7 +12,8 @@ Solution posted by @vemman below.
 > My Solution
 > 
 > I replaced INC_ROOT in function url with this dirname($_SERVER['SCRIPT_NAME'])
-> So replace your function url" with the bottom one
+
+## SOLUTION: Replace your function url with the bottom one
 
 `public static function url($location = null)
  { return (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on' ? 
