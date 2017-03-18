@@ -4,7 +4,7 @@
 
 1. Replace ```<?=$siteTitle?>``` with ```<?=wCMS::get('config','siteTitle')?>```
 
-2. Replace ```<?=$title?>``` with ```<?=wCMS::get('config','siteTitle')?>```
+2. Replace ```<?=$title?>``` with ```<?=wCMS::get('page','title')?>```
 
 3. Replace ```<?=$description?>``` with ```<?=wCMS::page('description')?>```
 
