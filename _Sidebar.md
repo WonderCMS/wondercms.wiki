@@ -15,7 +15,6 @@
 * [[Backup all files]]
 * [[Create theme in 8 easy steps]]
 * [[Hide page from menu]]
-* [[Create new editable areas]]
 * [[Update theme to work with WonderCMS 2.0.0]]
 
 ***
