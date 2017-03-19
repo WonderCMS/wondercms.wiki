@@ -40,5 +40,5 @@
 **Links**
 * [Main WonderCMS website](https://www.wondercms.com)
 * [Community](https://www.wondercms.com/forum)
-* [Themes](https://github.com/robiso.com/wondercms-themes)
-* [Plugins](https://github.com/robiso.com/wondercms-plugins)
+* [Themes](https://github.com/robiso/wondercms-themes)
+* [Plugins](https://github.com/robiso/wondercms-plugins)
