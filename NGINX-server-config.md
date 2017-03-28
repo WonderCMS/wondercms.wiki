@@ -1,16 +1,18 @@
 Paste the below code into your NGINX server config.
 
-`location ~ database.js {`
-	`return 403;`
-`}`
+```
+location ~ database.js {
+	return 403;
+}
 
-`autoindex off;`
+autoindex off;
 
-`location / {`
-	`if (!-e $request_filename) {`
-		`rewrite ^/(.+)$ /index.php?page= last;`
-	`}`
-`}`
+location / {
+	if (!-e $request_filename) {
+		rewrite ^/(.+)$ /index.php?page= last;
+	}
+}
+```
 
 The code above replicates Apache's htaccess functionality with the power of your NGINX server config. Since NGINX doesn't have the "traditional" htaccess file, this is necessary to make WonderCMS work properly.
 
