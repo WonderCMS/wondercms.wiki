@@ -8,7 +8,7 @@ Paste the below code into your NGINX server config.
 
 `location / {`
 	`if (!-e $request_filename) {`
-		`rewrite ^/(.+)$ /index.php?page=$1 last;`
+		`rewrite ^/(.+)$ /index.php?page= last;`
 	`}`
 `}`
 
