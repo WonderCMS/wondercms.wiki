@@ -1,5 +1,6 @@
 # WonderCMS documentation
-    Use the quick links on your right to start reading up on WonderCMS. You can start with some simple do's and don'ts:
+    Use the quick links on your right to start reading up on WonderCMS.
+    Start with some simple do's and don'ts listed below.
 
 ## Simple do's and don'ts
 #### Do's
