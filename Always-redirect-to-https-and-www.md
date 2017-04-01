@@ -15,7 +15,8 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)$ index.php?page= [QSA,L]
 RewriteRule database.js - [F]
 ```
-Your website should now always redirect to ***https://www.***example.com
+Your website should now always redirect to https://www.example.com
 
-Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider.
-Note 2: htaccess is included in our one click updater, but we haven't overwritten in a while, so you can safely use this solution.
+> Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider.
+
+> Note 2: htaccess is included in our one click updater, but we haven't overwritten in a while, so you can safely use this solution.
