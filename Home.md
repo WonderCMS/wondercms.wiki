@@ -13,8 +13,7 @@
 #### Don'ts
 1. **Don't edit index.php**, htaccess or the default theme.
     - Important because the built in **[one click updater](https://github.com/robiso/wondercms/wiki/One-click-update) overwrites these files**.
-2. Don't use/avoid using special characters to have user friendlier URL's.
-3. Don't name a page the same name as the subdirectory it's in.
+2. Don't name a page the same name as the subdirectory it's in.
 ***
 
 Need support? Check out the [WonderCMS community](https://www.wondercms.com/forum)
