@@ -18,7 +18,7 @@
 * [[Create theme in 8 easy steps]]
 * [[Update theme to work with WonderCMS 2.0.0]]
 * [[Always redirect to https and www]]
-* [[Fetch page content from database]]
+* [[Get data from database]]
 ***
 
 **Specific features**
