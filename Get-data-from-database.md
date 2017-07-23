@@ -45,7 +45,7 @@ Getting page data using the wCMS get function **wCMS::get('pages', 'PAGENAME')->
 <?php echo wCMS::page('keywords'); ?>
 ```
 
-> Example B4: Get **current pag**e description
+> Example B4: Get **current page** description
 ```
 <?php echo wCMS::page('description'); ?>
 ```
@@ -75,7 +75,7 @@ Getting other data using the wCMS get function **wCMS::get('config', 'PARAM');**
 ```
 <?php echo wCMS::get('config', 'theme'); ?>
 ```
-> Example C3: Get default page
+> Example C4: Get default page name
 ```
 <?php echo wCMS::get('config', 'defaultPage'); ?>
 ```
