@@ -10,17 +10,18 @@
 
 **How to**
 * [[Login]]
+* [[Hide page from menu]]
+* [[Backup all files]]
 * [[Change default password]]
 * [[Change default login URL]]
 * [[Create new editable areas]]
-* [[Backup all files]]
 * [[Create theme in 8 easy steps]]
-* [[Hide page from menu]]
 * [[Update theme to work with WonderCMS 2.0.0]]
 * [[Always redirect to https and www]]
+* [[Fetch page content from database]]
 ***
 
-**Features**
+**Specific features**
 * [[One click update]]
 * [[Optional: functions.php file]]
 
@@ -39,7 +40,7 @@
 ***
 
 **Links**
-* [Main WonderCMS website](https://www.wondercms.com)
+* [WonderCMS website](https://www.wondercms.com)
 * [Community](https://www.wondercms.com/forum)
 * [Themes](https://github.com/robiso/wondercms-themes)
 * [Plugins](https://github.com/robiso/wondercms-plugins)
