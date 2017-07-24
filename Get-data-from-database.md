@@ -1,7 +1,7 @@
 ## How to get page data from database.js
 Getting page data using the wCMS get function **wCMS::get('pages', 'PAGENAME')->PARAM;**
 
-- **PAGENAME** - actual page name of the page you want to get data from
+- **PAGENAME** - actual page name of the page you want to get data from (example: about)
 - **PARAM** - page parameter. Available PARAMs for pages:
   - content
   - title
