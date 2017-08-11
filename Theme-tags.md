@@ -1,32 +1,18 @@
 ## List of theme tags/elements and description
-- `<?=wCMS::get('config','siteTitle')?>`
-  - returns website title
-- `<?=wCMS::page('title')?>`
-  - returns current page title
-- `<?=wCMS::page('description')?>`
-  - returns current page description
-- `<?=wCMS::page('keywords')?>`
-  - returns current page keywords
-- `<?=wCMS::page('content')?>`
-  - returns current content
-- `<?=wCMS::asset('css/style.css')?>`
-  - returns CSS file to currently active theme
-- `<?=wCMS::css()?>`
-  - returns admin and plugin CSS files
-- `<?=wCMS::js()?>`
-  - returns admin and plugin JavaScript files
-- `<?=wCMS::alerts()?>`
-  - returns alerts and success/error messages
-- `<?=wCMS::settings()?>`
-  - returns the settings panel
-- `<?=wCMS::url()?>`
-  - returns homepage URL
-- `<?=wCMS::menu()?>`
-  - returns menu items in `<li></li>` tags
-- `<?=wCMS::block('subside')?>`
-  - returns editable block named _subside_ from database
-- `<?=wCMS::footer()?>`
-  - returns website footer
+- `<?=wCMS::get('config','siteTitle')?>` - returns website title
+- `<?=wCMS::page('title')?>` - returns current page title
+- `<?=wCMS::page('description')?>` - returns current page description
+- `<?=wCMS::page('keywords')?>` - returns current page keywords
+- `<?=wCMS::page('content')?>` - returns current content
+- `<?=wCMS::asset('css/style.css')?>` - returns CSS file to currently active theme
+- `<?=wCMS::css()?>` - returns admin and plugin CSS files
+- `<?=wCMS::js()?>` - returns admin and plugin JavaScript files
+- `<?=wCMS::alerts()?>` - returns alerts and success/error messages
+- `<?=wCMS::settings()?>` - returns the settings panel
+- `<?=wCMS::url()?>` - returns homepage URL
+- `<?=wCMS::menu()?>` - returns menu items in `<li></li>` tags
+- `<?=wCMS::block('subside')?>` - returns editable block named _subside_ from database
+- `<?=wCMS::footer()?>` - returns website footer
 
 #### Necessary libraries to make WonderCMS work seamlessly
 - `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">`
