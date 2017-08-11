@@ -28,14 +28,15 @@
 ***
 
 **Theme**
-* [[Theme elements]]
+* [[Theme tags]]
 * [[Add favicon]]
 
 ***
 
-**Troubleshooting**
+**Troubleshooting/Errors**
 * [[500 internal server error]]
 * [[URLs mailformed on Windows IIS]]
+* [[Other errors]]
 
 ***
 
