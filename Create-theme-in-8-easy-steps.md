@@ -1,10 +1,12 @@
+#### A list of all theme tags can be found [here](https://github.com/robiso/wondercms/wiki/Theme-tags).
+
 ## Theme rules
-1. Every theme needs to have its own folder. For this example we'll use new-theme.
-2. Your new-theme folder needs to be in the themes folder.
-3. Your new-theme folder needs two files - theme.php and style.css.
- - theme.php -> theme layout and a few simple tags that make WonderCMS work **(explained below - line by line)**
- - style.css -> CSS styling for the theme -> has to be in its own css folder
- - optional [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
+- Every theme needs to have its own folder. For this example we'll create a theme folder called _new-theme_.
+- Your _new-theme_ folder needs to be in the themes folder.
+- Your _new-theme_ needs two files
+  - _theme.php_ -> theme layout and a few simple tags that make WonderCMS work **(explained below line by line)**
+  - _style.css_ -> CSS styling for the theme -> has to be in its own css folder
+- optional [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
 
 
 ### 1. Starting with a simple few tags between your `<head> </head>` in theme.php
@@ -15,9 +17,11 @@
 	<meta charset="UTF-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+
 	<title><?=wCMS::get('config','siteTitle')?> - <?=wCMS::page('title')?></title>
 	<meta name="description" content="<?=wCMS::page('description')?>">
 	<meta name="keywords" content="<?=wCMS::page('keywords')?>">
+
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
 	<link rel="stylesheet" href="<?=wCMS::asset('css/style.css')?>">
 	<?=wCMS::css()?>
@@ -83,14 +87,12 @@
 ### 8. Additional scripts before closing the `</body>`
 ```
 	<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/jquery.autosize/3.0.17/autosize.min.js"></script>
 	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
 	<?=wCMS::js()?>
 </body>
 </html>
 ```
 > - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>` includes minimized jQuery
-> - `<script src="https://cdn.jsdelivr.net/jquery.autosize/3.0.17/autosize.min.js"></script>` includes AutoSize which enables textareas to change it's height automatically as you're editing content
 > - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>` bootstrap.js minimized, required for animations
 > - `<?=wCMS::js()?>` returns the admin JavaScript functionality which is required for saving content
 
