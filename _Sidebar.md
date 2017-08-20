@@ -12,6 +12,7 @@
 * [[Login]]
 * [[Hide page from menu]]
 * [[Backup all files]]
+* [[Restore backup]]
 * [[Change default password]]
 * [[Change default login URL]]
 * [[Create new editable areas]]
