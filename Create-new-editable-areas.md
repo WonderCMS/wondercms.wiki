@@ -1,4 +1,4 @@
-## How to create new editable areas
+## How to create new editable areas (2 options)
 
 
 ### Creating new editable areas with a plugin.
