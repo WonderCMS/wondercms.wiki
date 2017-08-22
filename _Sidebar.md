@@ -4,7 +4,6 @@
 * [[Download]]
 * [[One step install]]
 * [[Requirements]]
-* [[NGINX server config]]
 
 ***
 
@@ -20,6 +19,8 @@
 * [[Update theme to work with WonderCMS 2.0.0]]
 * [[Always redirect to https and www]]
 * [[Get data from database]]
+* [[NGINX server config]]
+* [[IIS server config]]
 ***
 
 **Specific features**
