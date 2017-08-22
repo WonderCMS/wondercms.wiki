@@ -15,8 +15,6 @@
 * [[Change default password]]
 * [[Change default login URL]]
 * [[Create new editable areas]]
-* [[Create theme in 8 easy steps]]
-* [[Update theme to work with WonderCMS 2.0.0]]
 * [[Always redirect to https and www]]
 * [[Get data from database]]
 * [[NGINX server config]]
@@ -32,7 +30,8 @@
 **Theme**
 * [[Theme tags]]
 * [[Add favicon]]
-
+* [[Create theme in 8 easy steps]]
+* [[Update theme to work with WonderCMS 2.0.0]]
 ***
 
 **Troubleshooting/Errors**
