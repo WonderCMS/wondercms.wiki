@@ -2,6 +2,7 @@
 - PHP 5.5 or greater
   - PHP mbstring extension
   - PHP cURL extension
+  - PHP zip/unzip extension
 - support for htaccess (Module mod_rewrite or NGINX server config)
 - any type of hosting/server (Apache, NGINX or IIS)
 
