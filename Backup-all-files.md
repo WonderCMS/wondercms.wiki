@@ -1,7 +1,7 @@
 ## How to back up all files
-> NOTE: This step requires logging into your hosting control panel.
-- After logging into your hosting administration panel/cPanel/file manager (with login info as provided by your hosting provider), download all WonderCMS files either by using drag and drop or by selecting the files and clicking download.
-- You can also use an FTP client to copy your WonderCMS files.
+1. Log into your WonderCMS website.
+2. Go to Settings->Security.
+3. Click Backup website.
 
 ### How to restore backup
-- Simply upload the files back to your host and you're done.
+- https://github.com/robiso/wondercms/wiki/Restore-backup
