@@ -92,7 +92,7 @@
 </body>
 </html>
 ```
-> - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>` includes minimized jQuery
+> - `<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>` includes minimized jQuery
 > - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>` bootstrap.js minimized, required for animations
 > - `<?=wCMS::js()?>` returns the admin JavaScript functionality which is required for saving content
 
