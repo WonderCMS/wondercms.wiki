@@ -37,6 +37,7 @@
 **Troubleshooting/Errors**
 * [[500 internal server error]]
 * [[URLs mailformed on Windows IIS]]
+* [[Persistent "New WonderCMS update available" message]]
 * [[Other errors]]
 
 ***
