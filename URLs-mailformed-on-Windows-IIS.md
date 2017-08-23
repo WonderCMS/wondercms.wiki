@@ -1,5 +1,8 @@
-Solution posted by @vemman below.
+### Solution 1
+Ensure you have configured your web.config for clean URLs: https://github.com/robiso/wondercms/wiki/IIS-server-config
 
+### Solution 2
+- posted by @vemman
 > On windows machines the URLs are malformed
 > Instead of http://localhost/works/wondercms/loginURL I get http://localhostd/Works/wondercms/loginURL
 > 
@@ -13,7 +16,7 @@ Solution posted by @vemman below.
 > 
 > I replaced INC_ROOT in function url with this dirname($_SERVER['SCRIPT_NAME'])
 
-## SOLUTION: Replace your function url with the bottom one
+## SOLUTION 2: Replace your function url with the bottom one
 
 `public static function url($location = null)
  { return (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on' ? 
