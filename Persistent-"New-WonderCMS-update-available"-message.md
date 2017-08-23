@@ -1,0 +1,12 @@
+### What causes this message to appear
+WonderCMS makes two verifications:
+1. Checks the version of your WonderCMS in index.php.
+2. Checks the latest version number from https://github.com/robiso/wondercms/blob/master/version
+3. If those two versions are different, the update message appears.
+
+### Why won't it go away?
+Possible causes:
+1. Your hosting package does not include cURL, which takes care of overwriting files from GitHub to your website.
+   - Solution: contact your hosting provided to install cURL, or if you have permissions, install cURL
+2. You are running WonderCMS on a local computer and cURL does have a certificate.
+   - Solution: install a certificate on your local computer: https://stackoverflow.com/questions/14987857/what-exactly-is-cacert-pem-for
