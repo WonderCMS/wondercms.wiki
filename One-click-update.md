@@ -11,7 +11,7 @@ Once you log into your WonderCMS website, a comparison between the version writt
 - .htaccess gets rarely updated
 
 ***
-**NOTE 1: The update button appears only after a freshly started login session.**
+**NOTE 1: Always use the one click backup feature before updating. Delete backup files from server after downloading them.**
 ***
 **NOTE 2: Backup your index.php if you've made changes to it. This prevents any changes made from being overwritten when updating.**
 ***
