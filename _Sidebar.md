@@ -8,23 +8,18 @@
 ***
 
 **How to**
-* [[Login]]
-* [[Hide page from menu]]
-* [[Backup all files]]
-* [[Restore backup]]
-* [[Change default password]]
-* [[Change default login URL]]
-* [[Create new editable areas]]
 * [[Always redirect to https and www]]
+* [[Backup all files]]
+* [[Change default login URL]]
+* [[Change default password]]
+* [[Create new editable areas]]
 * [[Get data from database]]
-* [[NGINX server config]]
+* [[Hide page from menu]]
 * [[IIS server config]]
-***
-
-**Specific features**
-* [[One click update]]
-* [[Optional: functions.php file]]
-
+* [[Login]]
+* [[NGINX server config]]
+* [[Restore backup]]
+* [[Update]]
 ***
 
 **Theme**
@@ -32,6 +27,13 @@
 * [[Add favicon]]
 * [[Create theme in 8 easy steps]]
 * [[Update theme to work with WonderCMS 2.0.0]]
+
+***
+
+**Features description**
+* [[One click update]]
+* [[Optional: functions.php file]]
+
 ***
 
 **Troubleshooting/Errors**
