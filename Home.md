@@ -10,8 +10,7 @@
 
 ### ✗ DON'T
 1. **Don't edit index.php**.
-    - Important because the built in **[one click updater](https://github.com/robiso/wondercms/wiki/One-click-update) overwrites index.php**.
-2. Don't name a page the same name as the subdirectory it's in.
+    - Important because the built in **[one click updater](https://github.com/robiso/wondercms/wiki/One-click-update) overwrites index.php**. Any changes  made to index.php **WILL BE LOST** after clicking "Update".
 ***
 
 Need support? Check out the [WonderCMS community](https://www.wondercms.com/forum).
