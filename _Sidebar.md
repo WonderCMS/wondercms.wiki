@@ -23,9 +23,9 @@
 ***
 
 **Theme**
-* [[Theme tags]]
 * [[Add favicon]]
 * [[Create theme in 8 easy steps]]
+* [[Theme tags]]
 * [[Update theme to work with WonderCMS 2.0.0]]
 
 ***
@@ -38,8 +38,9 @@
 
 **Troubleshooting/Errors**
 * [[500 internal server error]]
-* [[URLs mailformed on Windows IIS]]
 * [[Persistent "New WonderCMS update available" message]]
+* [[URLs mailformed on Windows IIS]]
+
 * [[Other errors]]
 
 ***
