@@ -3,5 +3,8 @@
 2. Go to Settings->Security.
 3. Click Backup website.
 
-### How to restore backup
+A zip file will be generated and you will be prompted to download it.
+> **NOTE: Always remove backup files after downloading them. Backup files can be removed in Settings->Files.**
+
+### How to restore backups
 - https://github.com/robiso/wondercms/wiki/Restore-backup
