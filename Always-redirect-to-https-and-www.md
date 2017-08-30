@@ -12,7 +12,7 @@ RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.+)$ index.php?page= [QSA,L]
+RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
 RewriteRule database.js - [F]
 ```
 Your website should now always redirect to https://www.example.com
