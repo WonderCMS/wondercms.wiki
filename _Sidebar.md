@@ -9,6 +9,7 @@
 
 **How to**
 * [[Always redirect to https and www]]
+* [[Additional security configuration(s)]]
 * [[Backup all files]]
 * [[Change default login URL]]
 * [[Change default password]]
