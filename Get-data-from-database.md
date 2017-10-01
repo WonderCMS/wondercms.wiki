@@ -1,81 +1,42 @@
-## How to get page data from database.js
-Getting page data using the wCMS get function **wCMS::get('pages', 'PAGENAME')->PARAM;**
+# Get specific page data from database.js
+Fetching specific page data can be done with the wCMS::get() function.
+- **wCMS::get('pages', 'PAGENAME')->PARAM;**
 
-- **PAGENAME** - actual page name of the page you want to get data from (example: about)
-- **PARAM** - page parameter. Available PARAMs for pages:
+Explanation of **PAGENAME** and **PARAM** and how they can be used:
+- **PAGENAME** - name of the page you want to get data from. For this example, we will use the page _about_.
+- **PARAM** - page parameter. Available page parameters (for pages) are:
   - content
+    - example: `<?php echo wCMS::get('pages', 'about')->content; ?>` returns _content_ for page about
   - title
+    - example: `<?php echo wCMS::get('pages', 'about')->title; ?>` returns _title_ for page about
   - description
+    - example: `<?php echo wCMS::get('pages', 'about')->description; ?>` returns _description_ for page about
   - keywords
-  - other PARAMs available with plugins such as additional contents
+    - example: `<?php echo wCMS::get('pages', 'about')->keywords; ?>` returns _keywords_ for page about
+  - other PARAMs are available with plugins (such as additional contents)
 
 
-### - Examples A - get specific/static page content (editing of theme.php required)
-> Example A1: Get the content for page **about** from database.js
-```
-<?php echo wCMS::get('pages', 'about')->content; ?>
-```
-> Example A2: Get title for page **about**
-```
-<?php echo wCMS::get('pages', 'about')->title; ?>
-```
+# Get dynamic page content
+- `<?php echo wCMS::page('content'); ?>` returns _content_ for current page
+- `<?php echo wCMS::page('title'); ?>` returns _title_ for current page
+- `<?php echo wCMS::page('keywords'); ?>` returns _keywords_ for current page
+- `<?php echo wCMS::page('description'); ?> ` returns _description_ for current page
 
-> Example A3: Get keywords for page **about**
-```
-<?php echo wCMS::get('pages', 'about')->keywords; ?>
-```
-
-> Example A4: Get description for page **about**
-```
-<?php echo wCMS::get('pages', 'about')->description; ?>
-```
-
-### - Examples B - get dynamic page content (editing of theme.php required)
-> Example B1: Get content for **current page** from database.js
-```
-<?php echo wCMS::page('content'); ?>
-```
-> Example B2: Get **current page** title
-```
-<?php echo wCMS::page('title'); ?>
-```
-
-> Example B3: Get **current page** keywords
-```
-<?php echo wCMS::page('keywords'); ?>
-```
-
-> Example B4: Get **current page** description
-```
-<?php echo wCMS::page('description'); ?>
-```
-
-## How to get other data from database.js
-Getting other data using the wCMS get function **wCMS::get('config', 'PARAM');** (notice how the syntax is even easier here than fetching page data shown above).
+# How to get other data (data unrelated to pages)
+Getting other data using the wCMS get function **wCMS::get('config', 'PARAM');** (notice how the syntax is shorter than fetching page data shown above).
 
 - Available PARAMs for config
-  - dbVersion (returns database version)
-  - siteTitle (returns main website title)
-  - theme (returns current chosen theme)
-  - defaultPage (returns the default home page)
-  - login (returns the default login URL)
-  - password (returns a hashed password)
-  - menuItems (returns menu items)
-
-### - Examples C - get config data (editing of theme.php required)
-> Example C1: Get database version from database.js
-```
-<?php echo wCMS::get('config', 'dbVersion'); ?>
-```
-> Example C2: Get main website title
-```
-<?php echo wCMS::get('config', 'siteTitle'); ?>
-```
-> Example C3: Get theme name
-```
-<?php echo wCMS::get('config', 'theme'); ?>
-```
-> Example C4: Get default page name
-```
-<?php echo wCMS::get('config', 'defaultPage'); ?>
-```
+  - dbVersion
+    - example: `<?php echo wCMS::get('config', 'dbVersion'); ?>` returns _database version_
+  - siteTitle
+    - example: `<?php echo wCMS::get('config', 'siteTitle'); ?>` returns _main website title_
+  - theme
+    - example: `<?php echo wCMS::get('config', 'theme'); ?>` returns current chosen theme
+  - defaultPage
+    - example: `<?php echo wCMS::get('config', 'defaultPage'); ?>` returns the default home page
+  - login
+    - example: `<?php echo wCMS::get('config', 'login'); ?>` returns the default login URL 
+  - password
+    - example: `<?php echo wCMS::get('config', 'password'); ?>` returns a hashed password
+  - menuItems
+    - example: `<?php echo wCMS::get('config', 'menuItems'); ?>` returns menu items
