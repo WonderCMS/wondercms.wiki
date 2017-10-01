@@ -10,7 +10,7 @@
 - `<?=wCMS::alerts()?>` - returns alerts and success/error messages
 - `<?=wCMS::settings()?>` - returns the settings panel
 - `<?=wCMS::url()?>` - returns homepage URL
-- `<?=wCMS::menu()?>` - returns menu items in `<li></li>` tags
+- `<?=wCMS::menu()?>` - returns each menu item as list item <li><a href="//example.com/home">home</a></li>
 - `<?=wCMS::block('subside')?>` - returns editable block named _subside_ from database
 - `<?=wCMS::footer()?>` - returns website footer
 
