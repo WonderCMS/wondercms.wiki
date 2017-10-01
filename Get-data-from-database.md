@@ -39,4 +39,4 @@ Getting other data using the wCMS get function **wCMS::get('config', 'PARAM');**
   - password
     - example: `<?php echo wCMS::get('config', 'password'); ?>` returns a hashed password
   - menuItems
-    - example: `<?php echo wCMS::get('config', 'menuItems'); ?>` returns menu items
+    - example: `<?php echo wCMS::get('config', 'menuItems'); ?>` returns each menu item as list item `<li><a href="//example.com/home">home</a></li>`
