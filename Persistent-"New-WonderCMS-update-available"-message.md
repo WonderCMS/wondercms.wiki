@@ -1,4 +1,4 @@
-### Why does "Update" this message appear
+### Why does the "Update" message appear
 WonderCMS makes two verifications:
 1. Checks the version of your WonderCMS in index.php.
 2. Checks the latest version number from https://github.com/robiso/wondercms/blob/master/version
