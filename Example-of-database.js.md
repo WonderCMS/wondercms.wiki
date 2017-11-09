@@ -1,4 +1,4 @@
-## Database gets generated the first time you visit your website.
+## Database.js gets generated the first time you visit your website.
 Below is an example of the default database.
 ```
 {
