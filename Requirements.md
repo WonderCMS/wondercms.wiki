@@ -1,4 +1,4 @@
-### WonderCMS requirements
+## WonderCMS requirements
 - PHP 5.5 or greater
   - PHP cURL extension (for local servers, install a certificate to avoid the [persistent "Update" message error](https://github.com/robiso/wondercms/wiki/Persistent-%22New-WonderCMS-update-available%22-message#why-does-the-update-message-appear))
   - PHP mbstring extension
