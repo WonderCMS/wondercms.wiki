@@ -15,13 +15,13 @@ Explanation of **PAGENAME** and **PARAM** and how they can be used:
   - other PARAMs are available with plugins (such as additional contents)
 
 
-# Get dynamic page content
+## Get dynamic page content
 - `<?php echo wCMS::page('content'); ?>` returns _content_ for current page
 - `<?php echo wCMS::page('title'); ?>` returns _title_ for current page
 - `<?php echo wCMS::page('keywords'); ?>` returns _keywords_ for current page
 - `<?php echo wCMS::page('description'); ?> ` returns _description_ for current page
 
-# How to get other data (data unrelated to pages)
+## How to get other data (data unrelated to pages)
 Getting other data using the wCMS get function **wCMS::get('config', 'PARAM');** (notice how the syntax is shorter than fetching page data shown above).
 
 - Available PARAMs for config
