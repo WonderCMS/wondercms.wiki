@@ -1,4 +1,3 @@
-## Get specific page data from database.js
 Fetching specific page data can be done with the wCMS::get() function.
 - **wCMS::get('pages', 'PAGENAME')->PARAM;**
 
