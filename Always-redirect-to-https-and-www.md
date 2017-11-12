@@ -1,4 +1,3 @@
-## Always redirect to https://www.
  - copy and paste the code below into your .htaccess file
 Add the below to your htacceess file. Paste it under the _RewriteEngine on_
 
