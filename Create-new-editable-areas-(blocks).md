@@ -1,6 +1,3 @@
-## How to create new editable areas (2 options)
-
-
 ### Creating new editable areas with a plugin.
 1. Download the [additional contents plugin](https://github.com/robiso/wondercms-plugins/releases/download/additional-contents/addition_contents.zip), unzip and upload to your plugins folder.
 2. A green "+" will appear on your website, enabling you to create new editable areas easily and additionally hide/show them for each page.
