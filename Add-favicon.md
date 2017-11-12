@@ -1,5 +1,3 @@
-## How to add favicon
-
 1. In your theme.php, add the below code between your <head>  </head> tags.
 
 `<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">`
