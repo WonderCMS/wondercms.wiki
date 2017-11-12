@@ -1,7 +1,6 @@
 ## Unzip and upload the files anywhere on your server.
-WonderCMS works by default on Apache servers with htaccess enabled.
+- Your WonderCMS website is now setup, you can access visit your website and login.
 
-## Additional steps for NGINX and IIS
-### [NGINX server config](https://github.com/robiso/wondercms/wiki/NGINX-server-config)
-
-### [IIS server config](https://github.com/robiso/wondercms/wiki/IIS-server-config)
+### Additional steps (for NGINX and IIS)
+- [NGINX server config](https://github.com/robiso/wondercms/wiki/NGINX-server-config)
+- [IIS server config](https://github.com/robiso/wondercms/wiki/IIS-server-config)
