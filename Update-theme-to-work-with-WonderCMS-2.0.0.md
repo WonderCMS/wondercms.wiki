@@ -1,5 +1,3 @@
-## How to update your theme.php and make it work with WonderCMS 2.0.0
-
 ### Open your theme.php and replace your tags with the ones below
 
 1. Replace ```<?=$siteTitle?>``` with ```<?=wCMS::get('config','siteTitle')?>```
