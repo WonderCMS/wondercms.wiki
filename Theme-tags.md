@@ -1,4 +1,3 @@
-## List of theme tags/elements and description
 - `<?=wCMS::get('config','siteTitle')?>` - returns website title
 - `<?=wCMS::page('title')?>` - returns current page title
 - `<?=wCMS::page('description')?>` - returns current page description
