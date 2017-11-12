@@ -1,5 +1,3 @@
-## How to restore a backup in 3 steps
-
 > NOTE: This step requires logging into your hosting control panel.
 
 1. On your computer, unzip the backup you have downloaded through WonderCMS (Security -> Backup).
