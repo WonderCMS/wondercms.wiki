@@ -1,3 +1,5 @@
+### Forgotten password / Forgot your password?
+
 > NOTE: This step requires logging into your hosting control panel.
 
 1. On your computer, unzip the backup you have downloaded through WonderCMS (Security -> Backup).
