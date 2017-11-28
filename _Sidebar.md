@@ -20,6 +20,7 @@
 * [[Login]]
 * [[NGINX server config]]
 * [[Restore backup]]
+* [[Reset password]]
 * [[Update]]
 ***
 
