@@ -47,7 +47,7 @@
 ***
 
 **Links**
-* [WonderCMS website](https://www.wondercms.com)
-* [Community](https://www.wondercms.com/forum)
-* [Themes](https://github.com/robiso/wondercms-themes)
-* [Plugins](https://github.com/robiso/wondercms-plugins)
+* [WonderCMS website](https://wondercms.com)
+* [Community](https://wondercms.com/forum)
+* [Themes](https://wondercms.com/themes)
+* [Plugins](https://wondercms.com/plugins)
