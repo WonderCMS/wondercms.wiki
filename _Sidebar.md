@@ -19,6 +19,7 @@
 * [[IIS server config]]
 * [[Login]]
 * [[NGINX server config]]
+* [[Recover login URL]]
 * [[Reset password]]
 * [[Restore backup]]
 * [[Update]]
