@@ -14,4 +14,19 @@
     - Important because the built in **[one click updater](https://github.com/robiso/wondercms/wiki/One-click-update) overwrites index.php**. Any changes  made to index.php **WILL BE LOST** after clicking "Update".
 ***
 
+## Common questions / help
+* How to [[backup all files]]
+* How to find or [[recover login URL]]
+* How to [[reset password]] to admin
+* How to [[change default login URL]]
+* How to [[change default password]]
+* How to [[restore backup]]
+* How to [[update]]
+* What are blocks and how to [[create new editable areas (blocks)]]
+
+### Theme help
+* How to [[add favicon]]
+* How to [[create theme in 8 easy steps]]
+* List of all available [[theme tags]]
+***
 Need support? Check out the [WonderCMS community](https://www.wondercms.com/forum).
