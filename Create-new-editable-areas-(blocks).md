@@ -1,8 +1,8 @@
 ## What are editable blocks
-Blocks are _static_ editable blocks of content. In other words: static editable areas.
+- Blocks are **static editable areas of content**. In other words: static editable areas.
 
 ## What are editable areas
-- Regular editable areas are _dynamic_ and different for each page.
+- Regular editable areas are **dynamic (different) for each page**.
 
 ## How to display regular editable areas and how to display blocks (static editable areas)
 - Displaying dynamic page content (regular editable areas) is done with `<?=wCMS::page('content')?>`
