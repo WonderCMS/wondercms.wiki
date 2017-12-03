@@ -42,5 +42,4 @@ Blocks are _static_ editable blocks of content. In other words: static editable 
 4. Open theme.php and paste `<?=newEditableArea()?>` anywhere you wish to display this new editable area.
 
 You have now successfully created your first editable block called **newEditableArea** with the help of a function.
-
-> NOTE: Since the above `<?=newEditableArea()?>` is used for creating the new editable block and not displaying it, you can now call `<?=wCMS::block('newEditableArea')?>` instead of the function`<?=newEditableArea()?>`, to avoid additional checks and calls. This way you are not calling the newEditableArea function, but calling `wCMS::block('newEditableArea') `directly from the database.
+- Use `<?=wCMS::block('newEditableArea')?>` anywhere in your theme to display your static block.
