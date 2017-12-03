@@ -1,5 +1,4 @@
 ## List of all (46) functions
-- functions are listed in alphabetical order (A-Z).
 
 `addListener($hook, $functionName)`
 
@@ -9,7 +8,7 @@
 
 `asset($location)`
 
-`backup()`
+`backupAction()`
 
 `block($key)`
 
@@ -17,13 +16,15 @@
 
 `createDatabase()`
 
+`createMenuItem($content, $menu, $visibility)`
+
 `createPage($slug = false)`
 
 `css()`
 
 `db()`
 
-`deleteFileThemePlugin`
+`deleteFileThemePluginAction`
 
 `deletePageAction($needle = false, $menu = true)`
 
@@ -45,7 +46,7 @@
 
 `init`
 
-`installThemePlugin()`
+`installThemePluginAction()`
 
 `js()`
 
@@ -59,11 +60,9 @@
 
 `menu()`
 
-`newMenuItem($content, $menu, $visibility)`
-
 `notFoundView()`
 
-`notify()`
+`notifyAction()`
 
 `orderMenuItem($content, $menu)`
 
@@ -87,7 +86,7 @@
 
 `upgradeAction()`
 
-`uploadFile()`
+`uploadFileAction()`
 
 `url($location = '')`
 
