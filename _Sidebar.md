@@ -13,7 +13,7 @@
 * [[Backup all files]]
 * [[Change default login URL]]
 * [[Change default password]]
-* [[Create new editable areas (blocks)]]
+* [[Create new editable areas or editable blocks]]
 * [[Get data from database]]
 * [[Hide page from menu]]
 * [[IIS server config]]
