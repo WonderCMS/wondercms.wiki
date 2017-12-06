@@ -22,7 +22,7 @@
 * How to [[change default password]]
 * How to [[restore backup]]
 * How to [[update]]
-* What are blocks and how to [[create new editable areas (blocks)]]
+* What are blocks and how to [[create new editable areas or editable areas]]
 
 ### Theme help
 * How to [[add favicon]]
