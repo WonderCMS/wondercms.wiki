@@ -1,18 +1,18 @@
-## What are editable blocks
-- Blocks are **static editable areas of content**. In other words: static editable areas.
+## Difference between editable blocks and editable areas
+- Blocks = **static** editable areas
+- Regular editable areas = **dynamic** editable areas
 
-## What are editable areas
-- Regular editable areas are **dynamic (different) for each page**.
+### How to display regular (dynamic) editable areas
+`<?=wCMS::page('content')?>`
 
-## How to display regular editable areas and how to display blocks (static editable areas)
-- Displaying dynamic page content (regular editable areas) is done with `<?=wCMS::page('content')?>`
-- Displaying blocks (static editable areas) is done with: `<?=wCMS::block('yourEditableBlock')?>`
+### How to display editable blocks (static)
+`<?=wCMS::block('yourEditableBlockName')?>`
 
-### Creating new editable areas with a plugin.
+### Creating regular (dynamic) editable areas for a specific page with a plugin
 1. Download the [additional contents plugin](https://github.com/robiso/wondercms-plugins/releases/download/additional-contents/addition_contents.zip), unzip and upload to your plugins folder.
-2. A green "+" will appear on your website, enabling you to create new editable areas easily and additionally hide/show them for each page.
+2. A green "+" will appear once logged in, enabling you to create new editable areas easily and additionally hide/show them for each page.
 
-### Creating new blocks with functions.php.
+### Creating (static) editable blocks with functions.php
 1. Create functions.php file in your theme folder.
 2. Paste the following code into functions.php - **newEditableArea** can be renamed to anything else.
 ```
@@ -25,15 +25,17 @@
 
 		// Fetch the value of the newEditableArea from database
 		$value = wCMS::get('blocks','newEditableArea','content');
+
 		// If value is empty, let's put something in it by default
 		if (empty($value)) {
 			$value = 'Empty content';
 		}
 		if (wCMS::$loggedIn) {
-			// If logged in, make it editable
+			// If logged in, return block in editable mode
 			return wCMS::block('newEditableArea');
 		}
-		// If not logged in, return non-editable block
+
+		// If not logged in, return block in non-editable mode
 		return $value;
 	}
 ?>
