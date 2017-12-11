@@ -23,6 +23,7 @@
 * How to [[restore backup]]
 * How to [[update]]
 * What are blocks and how to [[create new editable areas or editable blocks]]
+* What is the WonderCMS [[5 file structure]]
 
 ### Theme help
 * How to [[add favicon]]
