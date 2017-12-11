@@ -1,0 +1,16 @@
+## 5 file structure
+- index.php - core file
+  - contains most of the functionality, about 47 functions
+  - view [index.php](https://github.com/robiso/wondercms/blob/master/index.php)
+- database.js
+  - database file, gets created the first time you visit your website
+  - check out how the default [database](https://github.com/robiso/wondercms/wiki/Default-database.js) looks like
+- htaccess
+  - takes care of clean URL's, denying access to database.js, disabling directory/file listing and server signature
+  - view [htaccess](https://github.com/robiso/wondercms/blob/master/.htaccess) looks like
+- theme.php
+  - default theme file
+  - view the [theme.php](https://github.com/robiso/wondercms/blob/master/themes/default/theme.php)
+- style.css
+  - default theme styles
+  - view the default [style.css](https://github.com/robiso/wondercms/blob/master/themes/default/css/style.css)
