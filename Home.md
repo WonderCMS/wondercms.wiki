@@ -22,6 +22,7 @@
 * How to [[change default password]]
 * How to [[restore backup]]
 * How to [[update]]
+* What does the [[default database.js]] look like
 * What are blocks and how to [[create new editable areas or editable blocks]]
 * What is the WonderCMS [[5 file structure]]
 
