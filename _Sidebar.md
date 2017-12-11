@@ -36,6 +36,7 @@
 **Features description**
 * [[One click update]]
 * [[Optional: functions.php file]]
+* [[Default database.js]]
 
 ***
 
