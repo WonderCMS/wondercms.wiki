@@ -1,5 +1,5 @@
 ## Default database.js
-- Below is the default database, which gets created/generated the first time you visit your website.
+- Below is the default database. It is created/generated the first time you visit your website.
 ```
 {
     "config": {
