@@ -37,6 +37,7 @@
 * [[One click update]]
 * [[Optional: functions.php file]]
 * [[Default database.js]]
+* [[Allowed extensions file types for uploads]]
 
 ***
 
