@@ -14,6 +14,7 @@
 * [[Change default login URL]]
 * [[Change default password]]
 * [[Create new editable areas or editable blocks]]
+* [[Edit the 404 page]]
 * [[Get data from database]]
 * [[Hide page from menu]]
 * [[IIS server config]]
@@ -54,3 +55,4 @@
 * [Community](https://wondercms.com/forum)
 * [Themes](https://wondercms.com/themes)
 * [Plugins](https://wondercms.com/plugins)
+* [Donate](https://wondercms.com/donate)
