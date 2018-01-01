@@ -4,6 +4,7 @@
 * [[Download]]
 * [[One step install]]
 * [[Requirements]]
+* [[List of all functions]]
 
 ***
 
