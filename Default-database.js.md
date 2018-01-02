@@ -3,7 +3,7 @@
 ```
 {
     "config": {
-        "dbVersion": "2.3.0",
+        "dbVersion": "2.4.0",
         "siteTitle": "Website title",
         "theme": "default",
         "defaultPage": "home",
@@ -41,7 +41,7 @@
             "content": "Static block called subside."
         },
         "footer": {
-            "content": "&copy;2017 Your website"
+            "content": "&copy;2018 Your website"
         }
     }
 }
