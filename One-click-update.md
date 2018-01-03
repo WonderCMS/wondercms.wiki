@@ -6,10 +6,9 @@ Once you log into your WonderCMS website, a comparison between the version writt
 
 ### What gets updated/frequency
 - index.php gets updated with each update
-- default theme.php gets rarely updated
-- default style.css gets rarely updated
-- .htaccess gets rarely updated
-
+- default theme.php gets updated rarely
+- default style.css gets updated rarely
+- .htaccess gets updated rarely
 ***
 **NOTE 1: Always use the one click backup feature before updating. Delete backup files from server after downloading them.**
 
