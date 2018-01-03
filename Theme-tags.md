@@ -1,17 +1,18 @@
+### Bolded theme tags below (7) are necessary and vital for creating a basic theme
 - `<?=wCMS::get('config','siteTitle')?>` - returns website title
 - `<?=wCMS::page('title')?>` - returns current page title
 - `<?=wCMS::page('description')?>` - returns current page description
 - `<?=wCMS::page('keywords')?>` - returns current page keywords
 - `<?=wCMS::page('content')?>` - **returns current page content**
-- `<?=wCMS::asset('css/style.css')?>` - returns CSS file to currently active theme
+- `<?=wCMS::asset('css/style.css')?>` - **returns CSS file to currently active theme**
 - `<?=wCMS::css()?>` - **returns admin and plugin CSS files**
 - `<?=wCMS::js()?>` - **returns admin and plugin JavaScript files**
-- `<?=wCMS::alerts()?>` - returns alerts and success/error messages
+- `<?=wCMS::alerts()?>` - **returns alerts and success/error messages**
 - `<?=wCMS::settings()?>` - **returns the settings panel**
 - `<?=wCMS::url()?>` - returns homepage URL
 - `<?=wCMS::menu()?>` - returns each menu item as list item `<li><a href="//example.com/home">home</a></li>`
 - `<?=wCMS::block('subside')?>` - returns editable block named _subside_ from database
-- `<?=wCMS::footer()?>` - returns website footer
+- `<?=wCMS::footer()?>` - **returns website footer**
 
 #### 3 necessary JS libraries to make WonderCMS work seamlessly
 - `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">`
@@ -19,7 +20,7 @@
     - Location: between the `<head></head>` tags
 - `<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>`
   - Description: jQuery library file
-    - Location: right before ending the `</body>`tag
+    - Location: before ending the `</body>`tag
 - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>`
   - Description: Bootstrap JavaScript library file
     - Location: between the `<head></head>` tags
