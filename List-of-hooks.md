@@ -10,4 +10,4 @@
  wCMS::addListener('footer', 'yourFunctionName');
 ```
 
-#### Check out this [simple hits counter plugin](https://github.com/robiso/wondercms-plugins/blob/master/plugins/hits-counter/hits-counter.php) to see how simple it is to create plugins!
+#### Check out this [simple hits counter plugin](https://github.com/robiso/wondercms-plugins/blob/master/plugins/hits-counter/hits-counter.php) to see how simple it is to create plugins.
