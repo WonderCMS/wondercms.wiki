@@ -13,7 +13,7 @@
 - `<?=wCMS::block('subside')?>` - returns editable block named _subside_ from database
 - `<?=wCMS::footer()?>` - returns website footer
 
-#### Necessary libraries to make WonderCMS work seamlessly
+#### Necessary JS libraries to make WonderCMS work seamlessly
 - `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">`
   - Description: Bootstrap CSS file
     - Location: between the `<head></head>` tags
