@@ -4,7 +4,7 @@
 - `<?=wCMS::page('keywords')?>` - returns current page keywords
 - `<?=wCMS::page('content')?>` - **returns current page content**
 - `<?=wCMS::asset('css/style.css')?>` - returns CSS file to currently active theme
-- `<?=wCMS::css()?>` - returns admin and plugin CSS files
+- `<?=wCMS::css()?>` - **returns admin and plugin CSS files**
 - `<?=wCMS::js()?>` - **returns admin and plugin JavaScript files**
 - `<?=wCMS::alerts()?>` - returns alerts and success/error messages
 - `<?=wCMS::settings()?>` - **returns the settings panel**
