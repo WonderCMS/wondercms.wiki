@@ -4,8 +4,9 @@
 * [[Download]]
 * [[One step install]]
 * [[Requirements]]
+* [[5 file structure]]
 * [[List of all functions]]
-
+* [[List of hooks]]
 ***
 
 **How to**
@@ -32,10 +33,6 @@
 * [[Create theme in 8 easy steps]]
 * [[Theme tags]]
 * [[Update theme to work with WonderCMS 2.0.0]]
-***
-
-**Plugin development**
-* [[List of hooks]]
 ***
 
 **Features description**
