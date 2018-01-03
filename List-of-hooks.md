@@ -1,5 +1,3 @@
-### This page is still being edited
-
 ### List of hooks/listeners
 - Used for attaching your functions to WonderCMS
 ```
@@ -11,6 +9,3 @@
  wCMS::addListener('getMenuSettings', 'yourFunctionName');
  wCMS::addListener('footer', 'yourFunctionName');
 ```
-
-### How to use hooks for creating plugins
-- 
