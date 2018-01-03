@@ -1,6 +1,6 @@
 ## 5 file structure
 - index.php - core file
-  - contains most of the functionality, about 47 functions
+  - contains most of the functionality, about 50 functions
   - view [index.php](https://github.com/robiso/wondercms/blob/master/index.php)
 - database.js
   - database file, gets created the first time you visit your website
