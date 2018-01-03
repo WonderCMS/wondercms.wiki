@@ -32,7 +32,10 @@
 * [[Create theme in 8 easy steps]]
 * [[Theme tags]]
 * [[Update theme to work with WonderCMS 2.0.0]]
+***
 
+**Plugin development**
+* [[List of hooks]]
 ***
 
 **Features description**
@@ -40,7 +43,6 @@
 * [[Optional: functions.php file]]
 * [[Default database.js]]
 * [[Allowed extensions file types for uploads]]
-
 ***
 
 **[[List of common errors]]**
@@ -50,10 +52,3 @@
 * [[Other errors]]
 
 ***
-
-**Links**
-* [WonderCMS website](https://wondercms.com)
-* [Community](https://wondercms.com/forum)
-* [Themes](https://wondercms.com/themes)
-* [Plugins](https://wondercms.com/plugins)
-* [Donate](https://wondercms.com/donate)
