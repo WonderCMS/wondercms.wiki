@@ -2,7 +2,7 @@
 - `<?=wCMS::page('title')?>` - returns current page title
 - `<?=wCMS::page('description')?>` - returns current page description
 - `<?=wCMS::page('keywords')?>` - returns current page keywords
-- `<?=wCMS::page('content')?>` - **returns current content**
+- `<?=wCMS::page('content')?>` - **returns current page content**
 - `<?=wCMS::asset('css/style.css')?>` - returns CSS file to currently active theme
 - `<?=wCMS::css()?>` - returns admin and plugin CSS files
 - `<?=wCMS::js()?>` - **returns admin and plugin JavaScript files**
