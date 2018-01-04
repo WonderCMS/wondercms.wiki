@@ -1,5 +1,11 @@
-### List of hooks/listeners
-- Used for attaching your functions to WonderCMS
+### Creating a plugin is easy
+- Each plugin has to be in it's own folder (example.com/plugins/**pluginFolderName**/).
+- Each plugin can have unlimited number of files.
+- WonderCMS will automatically include your plugin and plugin files.
+
+### List of available hooks/listeners
+- Listeners are ssed for attaching your functions to different parts of WonderCMS.
+- These hooks can be used inside your plugin PHP files (example.com/plugins/pluginFolderName/**myPluginFileName.php**).
 ```
  wCMS::addListener('page', 'yourFunctionName');
  wCMS::addListener('js', 'yourFunctionName');
@@ -10,4 +16,9 @@
  wCMS::addListener('footer', 'yourFunctionName');
 ```
 
-#### Check out this [simple hits counter plugin](https://github.com/robiso/wondercms-plugins/blob/master/plugins/hits-counter/hits-counter.php) to see how simple it is to create plugins.
+## Simple plugin example: [hits counter plugin](https://github.com/robiso/wondercms-plugins/blob/master/plugins/hits-counter/hits-counter.php)
+
+## How do I make my plugin downloadable by others?
+- Create a ZIP file of your plugin folder. If your plugin folder is "myAwesomePlugin", create a ZIP file of the "myAwesomePlugin" folder.
+- Upload ZIP file.
+- Anyone with your ZIP link will be able to install your plugin through the WonderCMS Settings panel.
