@@ -20,5 +20,5 @@
 
 ## How do I make my plugin downloadable by others?
 - Create a ZIP file of your plugin folder. If your plugin folder is "myAwesomePlugin", create a ZIP file of the "myAwesomePlugin" folder.
-- Upload ZIP file.
+- Upload ZIP file to GitHub (as a release file).
 - Anyone with your ZIP link will be able to install your plugin through the WonderCMS Settings panel.
