@@ -4,7 +4,7 @@
 - WonderCMS will automatically include your plugin and plugin files.
 
 ### List of available hooks/listeners
-- Listeners are ssed for attaching your functions to different parts of WonderCMS.
+- Listeners are used for attaching your functions to different parts of WonderCMS.
 - These hooks can be used inside your plugin PHP files (example.com/plugins/pluginFolderName/**myPluginFileName.php**).
 ```
  wCMS::addListener('page', 'yourFunctionName');
