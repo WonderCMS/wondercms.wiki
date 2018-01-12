@@ -12,3 +12,5 @@ After you've created a backup, proceed with the steps below.
 
 5. Save database.js.
 6. Your password is now reset to **admin**.
+
+**Change your password immediately after resetting your password!**
