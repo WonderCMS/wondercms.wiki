@@ -1,4 +1,4 @@
-### Forgotten password / Forgot your password?
+### How to restore backup in 3 steps
 
 > NOTE: This step requires logging into your hosting control panel.
 
