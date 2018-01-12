@@ -1,4 +1,4 @@
-### How to restore backup in 3 steps
+### How to restore a backup in 3 steps
 
 > NOTE: This step requires logging into your hosting control panel.
 
