@@ -6,6 +6,9 @@ Once you log into your WonderCMS website, a comparison between the version writt
 
 ### What gets updated/frequency
 - index.php gets updated with each update
+- htaccess gets rarely updated (but it happens)
+
+Don't edit these files, as they will be overwritten.
 
 ***
 **NOTE 1: Always use the one click backup feature before updating. Delete backup files from server after downloading them.**
