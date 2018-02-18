@@ -1,4 +1,4 @@
-## List of all (46) functions
+## List of all (46) PHP functions
 
 `addListener($hook, $functionName)`
 
