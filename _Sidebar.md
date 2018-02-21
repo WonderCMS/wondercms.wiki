@@ -12,6 +12,7 @@
 **How to**
 * [[Always redirect to https and www]]
 * [[Additional security configuration(s)]]
+* [[Add SRI tags to your theme libraries]]
 * [[Backup all files]]
 * [[Change default login URL]]
 * [[Change default password]]
