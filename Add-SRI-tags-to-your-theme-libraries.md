@@ -2,7 +2,7 @@
 - If you're using the default theme, there's no need to make any changes.
 
 
-### In your theme.php, make the following changes
+### In your theme.php, make the following changes (for custom themes)
 ----
 
 `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">`
