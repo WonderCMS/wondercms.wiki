@@ -3,7 +3,7 @@
 ## Theme rules
 - Every theme needs to have its own folder. For this example we'll create a theme folder called _new-theme_.
 - Your _new-theme_ folder needs to be in the themes folder.
-- Your _new-theme_ needs two files
+- Your _new-theme_ needs at least two files
   - _theme.php_ -> theme layout and a few simple tags that make WonderCMS work **(explained below line by line)**
   - _style.css_ -> CSS styling for the theme -> has to be in its own css folder
 - optional [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
@@ -22,7 +22,7 @@
 	<meta name="description" content="<?=wCMS::page('description')?>">
 	<meta name="keywords" content="<?=wCMS::page('keywords')?>">
 
-	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 	<link rel="stylesheet" href="<?=wCMS::asset('css/style.css')?>">
 	<?=wCMS::css()?>
 </head>
@@ -35,7 +35,7 @@
 >  - `<?=wCMS::page('title')?>` displays current page title
 >  - `<?=wCMS::page('description')?>` displays current page description
 >  - `<?=wCMS::page('keywords')?>` displays current page keywords
->  - `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">` includes minimized Bootstrap CSS
+>  - `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">` includes minimized Bootstrap CSS with SRI tag
 >  - `<link rel="stylesheet" href="<?=wCMS::asset('css/style.css')?>">` includes your style.css
 >  - `<?=wCMS::css()?>` includes the admin settings panel CSS
 
@@ -86,14 +86,14 @@
 
 ### 8. Additional scripts before closing the `</body>`
 ```
-	<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
-	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+	<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
 	<?=wCMS::js()?>
 </body>
 </html>
 ```
-> - `<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>` includes minimized jQuery
-> - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>` bootstrap.js minimized, required for animations
+> - `<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>` includes minimized jQuery
+> - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>` bootstrap.js minimized, required for animations
 > - `<?=wCMS::js()?>` returns the admin JavaScript functionality which is required for saving content
 
 ## Your first theme is ready!
