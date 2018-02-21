@@ -1,4 +1,4 @@
-# 3 steps for more security
+# 3 steps for more security (already included in default theme)
 - Replace the below libraries in your theme.php.
 
 ----
