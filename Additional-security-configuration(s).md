@@ -13,3 +13,6 @@ This brings
 - MIME type sniffing prevention
 - iframes to be allowed only from the same origin
 - stricter referrer policy
+
+## Also check how to add SRI tags to your custom theme
+- https://github.com/robiso/wondercms/wiki/Add-SRI-tags-to-your-theme-libraries
