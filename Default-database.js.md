@@ -1,5 +1,6 @@
 ## Default database.js
-- Below is the default database. It is created/generated the first time you visit your website.
+- in JSON format
+- database.js file is created/generated the first time you visit your website
 ```
 {
     "config": {
