@@ -34,8 +34,6 @@ wCMS::set('pages', 'Page-name', 'keywords', 'Page, keywords, here');
 wCMS::set('pages', 'Page-name', 'description', 'Page description for search engines.');
 ```
 
-To make this even easier to understand, take a look at the default database structure, and you'll quickly notice how you can set data to it.
+### Helpful links
 - [Default database structure](https://github.com/robiso/wondercms/wiki/Default-database.js)
-
-Additional links
 - [How to get data from database](https://github.com/robiso/wondercms/wiki/Get-data-from-database)
