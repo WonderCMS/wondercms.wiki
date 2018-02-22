@@ -41,6 +41,7 @@ Getting other data using the wCMS get function **wCMS::get('config', 'PARAM');**
   - menuItems
     - example: `<?php echo wCMS::get('config', 'menuItems'); ?>` returns each menu item as list item `<li><a href="//example.com/home">home</a></li>`
 
-Additional links
+
+### Helpful links
 - [Default database structure](https://github.com/robiso/wondercms/wiki/Default-database.js)
-- [How to set data to database](https://github.com/robiso/wondercms/wiki/Set-data-to-database)
+- [How to get data from database](https://github.com/robiso/wondercms/wiki/Get-data-from-database)
