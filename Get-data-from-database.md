@@ -1,4 +1,5 @@
-Fetching specific page data can be done with the wCMS::get() function.
+## wCMS::get()
+- can be used to get data from database.js
 - **wCMS::get('pages', 'PAGENAME')->PARAM;**
 
 Explanation of **PAGENAME** and **PARAM** and how they can be used:
@@ -39,3 +40,7 @@ Getting other data using the wCMS get function **wCMS::get('config', 'PARAM');**
     - example: `<?php echo wCMS::get('config', 'password'); ?>` returns a hashed password
   - menuItems
     - example: `<?php echo wCMS::get('config', 'menuItems'); ?>` returns each menu item as list item `<li><a href="//example.com/home">home</a></li>`
+
+Additional links
+- [Default database structure](https://github.com/robiso/wondercms/wiki/Default-database.js)
+- [How to set data to database](https://github.com/robiso/wondercms/wiki/Set-data-to-database)
