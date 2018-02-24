@@ -1,5 +1,5 @@
 ## Default database.js
-- in JSON format
+- JSON format
 - database.js file is created/generated the first time you visit your website
 ```
 {
