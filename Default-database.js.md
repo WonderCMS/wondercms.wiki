@@ -1,6 +1,6 @@
 ## Default database.js
 - JSON format
-- database.js file is created/generated the first time you visit your website
+- database.js file is created/generated the first time your website is visited
 ```
 {
     "config": {
