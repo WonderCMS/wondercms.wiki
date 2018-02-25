@@ -14,6 +14,7 @@
 * [[Additional security configuration(s)]]
 * [[Add SRI tags to your theme libraries]]
 * [[Backup all files]]
+* [[Create theme in 8 easy steps]]
 * [[Change default login URL]]
 * [[Change default password]]
 * [[Create new editable areas or editable blocks]]
