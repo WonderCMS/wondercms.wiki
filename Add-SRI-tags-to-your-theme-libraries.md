@@ -1,6 +1,5 @@
-# 3 steps for more security
+# SRI (Subresource Integrity) - 3 steps for more security
 - If you're using the default theme, there's no need to make any changes.
-
 
 ### In your theme.php, make the following changes (for custom themes)
 ----
