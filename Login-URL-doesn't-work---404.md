@@ -6,10 +6,11 @@ On some systems, **files that start their name with a dot are hidden** and can't
 ## 2 different possible fixes
 
 1. Enable visibility of hidden files on your computer.
-   - [How to show hidden files in Windows 7/8/10](https://www.technipages.com/show-hidden-files-windows)
-   - [How to show hidden files on macOS Sierra](https://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks/)
+   - [How to show hidden files on Windows 7/8/10](https://www.technipages.com/show-hidden-files-windows)
+   - [How to show hidden files on macOS Sierra](https://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks)
    - [How to show hidden files on earlier macOS versions](https://ianlunn.co.uk/articles/quickly-showhide-hidden-files-mac-os-x-mavericks/#show-hide-hidden-files-using-terminal)
- - Once you see the file, upload it to your hosting provider along with the other files where you want WonderCMS installed.
+   - [How to show hidden files on Ubuntu](https://help.ubuntu.com/stable/ubuntu-help/files-hidden.html)
+ - Once you see the **.htaccess** file, upload it to your hosting provider along with the other files where you want WonderCMS installed.
 
 **OR**
 
@@ -29,6 +30,6 @@ RewriteRule database.js - [F]
 .htaccess is a server file that servers multiple purposes:
 1. Prevents access to database.js.
 2. Creates clean URLS.
-  - example.com/index.php?page=home becomes example.com/home
+   - _example.com/index.php?page=home_ **becomes** _example.com/home_
 3. Disables server signature.
-4. Disabled directory and files listing.
+4. Disables directory and files listing.
