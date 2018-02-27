@@ -7,9 +7,9 @@
 - Listeners are used for attaching your functions to different parts of WonderCMS.
 - These hooks can be used inside your plugin PHP files (example.com/plugins/pluginFolderName/**myPluginFileName.php**).
 ```
- wCMS::addListener('page', 'yourFunctionName');
- wCMS::addListener('js', 'yourFunctionName');
- wCMS::addListener('css', 'yourFunctionName');
+ wCMS::addListener('page', 'yourFunctionName'); // attach your function to the page
+ wCMS::addListener('js', 'yourFunctionName'); // can be used for additional JavaScript
+ wCMS::addListener('css', 'yourFunctionName'); // can be used for additional CSS
  wCMS::addListener('settings', 'yourFunctionName');
  wCMS::addListener('menu', 'yourFunctionName');
  wCMS::addListener('getMenuSettings', 'yourFunctionName');
