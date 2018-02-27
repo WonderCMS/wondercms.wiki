@@ -35,7 +35,7 @@ Header always append X-Frame-Options SAMEORIGIN
 Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
 
-## In addition to the above, consider ALWAYS redirecting to https:// - [check the ULTIMATE htaccess settings](https://github.com/robiso/wondercms/wiki/Always-redirect-to-https-and-www#the-ultimate-htaccess-settings)
+## In addition to the above, consider ALWAYS redirecting to https:// - [check the ULTIMATE htaccess settings](https://github.com/robiso/wondercms/wiki/Always-redirect-to-https-and-www#the-final-ultimate-htaccess-settings)
 
 ## Also check how to add SRI tags to your custom theme
 - https://github.com/robiso/wondercms/wiki/Add-SRI-tags-to-your-theme-libraries
