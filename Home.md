@@ -15,6 +15,7 @@
 ***
 
 ## Common questions / help
+* [[List of common errors]] and fixes
 * How to [[backup all files]]
 * How to find or [[recover login URL]]
 * How to [[reset password]] to admin
@@ -30,5 +31,7 @@
 * How to [[add favicon]]
 * How to [[create theme in 8 easy steps]]
 * List of all available [[theme tags]]
+
+
 ***
 Need support? Check out the [WonderCMS community](https://www.wondercms.com/forum).
