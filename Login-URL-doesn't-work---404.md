@@ -1,7 +1,7 @@
 ## How to fix "Sorry, page not found" when visiting login URL and some other URLs
 There are 5 files when you unzip WonderCMS and one of them is a file called **.htaccess** (notice the dot in the name).
 
-On some systems, **files that start their name with a dot are hidden** and can't be copied. To make WonderCMS work, you  two options: enable the visibility of hidden files on your computer OR manually create a **.htaccess** file on your server.
+On some systems, **files that start their name with a dot are hidden** and can't be copied. To make WonderCMS work, you  have two options. Either (1) enable the visibility of hidden files on your computer OR (2) manually create a **.htaccess** file on your server.
 
 ## Fix 1: enable visibility of hidden files on your computer
    - [How to show hidden files on Windows 7/8/10](https://www.technipages.com/show-hidden-files-windows)
