@@ -1,3 +1,5 @@
+**IMPORTANT: Always create a backup prior to editing anything.**
+
 Copy and paste the code below into your .htaccess file
 - Paste it under the _RewriteEngine on_
 
@@ -36,14 +38,9 @@ Header always set X-Content-Type-Options: nosniff
 Header always append X-Frame-Options SAMEORIGIN
 Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
-These changes bring:
-- a stricter cookie policy,
-- additional XSS protection for when the user has is turned off by default (server side),
-- MIME type sniffing prevention,
-- iframes to be allowed only from the same origin and a
-- stricter referrer policy
 
-## Your final .htaccess file with ALL of the above changes included should look like:
+## THE ULTIMATE htaccess settings
+Your __.htaccess__ file with ALL of the above changes included should look like:
 ```
 Options -Indexes
 ServerSignature Off
@@ -66,7 +63,19 @@ Header always set X-Content-Type-Options: nosniff
 Header always append X-Frame-Options SAMEORIGIN
 Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
+Explanation of what the above htaccess does
+- turns off directory listing // included in WonderCMS by default
+- turns off server signature  // included by default
+- denies access to database.js // included by default
+- creates clean URLS (example.com/?page=home TO example.com/home) // included by default
+- always redirect to https:// and www on your website
+- a stricter cookie policy,
+- additional XSS protection for when the user has is turned off by default (server side),
+- MIME type sniffing prevention,
+- iframes to be allowed only from the same origin and a
+- stricter referrer policy
 
-> Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider.
 
-> Note 2: htaccess is included in our one click updater, but we haven't overwritten in a while, so you can safely use this solution.
+> **Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider to really make sure you can use HTTPS correctly.**
+
+> Note 2: At some point in the future (beginning of 2019), htaccess will be overwritten with the ultimate configuration listed above.
