@@ -70,7 +70,7 @@ Explanation of what the above htaccess does
 - creates clean URLS (example.com/?page=home TO example.com/home) // included by default
 - always redirect to https:// and www on your website
 - a stricter cookie policy,
-- additional XSS protection for when the user has is turned off by default (server side),
+- additional XSS protection for when the user has it turned off by default (server side),
 - MIME type sniffing prevention,
 - iframes to be allowed only from the same origin and a
 - stricter referrer policy
