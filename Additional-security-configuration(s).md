@@ -12,7 +12,7 @@ Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
 These changes bring:
 - a stricter cookie policy,
-- additional XSS protection for when the user has is turned off by default (server side),
+- additional XSS protection for when the user has it turned off by default (server side),
 - MIME type sniffing prevention,
 - iframes to be allowed only from the same origin and a
 - stricter referrer policy
