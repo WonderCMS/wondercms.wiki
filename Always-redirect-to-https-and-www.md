@@ -39,7 +39,7 @@ Header always append X-Frame-Options SAMEORIGIN
 Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
 
-## THE ULTIMATE htaccess settings
+## THE (final) ULTIMATE htaccess settings
 Your __.htaccess__ file with ALL of the above changes included should look like:
 ```
 Options -Indexes
@@ -75,6 +75,7 @@ Explanation of what the above htaccess does
 - iframes to be allowed only from the same origin and a
 - stricter referrer policy
 
+Save the __.htaccess__ file and your website is good to go!
 
 > **Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider to really make sure you can use HTTPS correctly.**
 
