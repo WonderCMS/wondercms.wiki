@@ -1,5 +1,6 @@
-**IMPORTANT: Always create a backup prior to editing anything. - You can find the ULTIMATE __.htaccess__ configuration at the end of this page.**
+**IMPORTANT: Always create a backup prior to editing anything.**
 
+## Redirect to https://www
 Copy and paste the code below into your __.htaccess__ file
 - Paste it under the _RewriteEngine on_
 
@@ -10,7 +11,8 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 ```
-The __.htaccess__ below redirects your website to __https://www__, and your __.htaccess__ file should look like this
+
+Your .htaccess file should look like this
 ```
 Options -Indexes
 ServerSignature Off
