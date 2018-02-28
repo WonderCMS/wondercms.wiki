@@ -1,6 +1,6 @@
 **IMPORTANT: Always create a backup prior to editing anything.**
 
-## Redirect to https://www
+## Always redirect to `https://www.`
 Copy and paste the code below into your __.htaccess__ file
 - Paste it under the _RewriteEngine on_
 
@@ -29,7 +29,7 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
 RewriteRule database.js - [F]
 ```
-Your website should now always redirect to https://www.example.com
+Your website should now always redirect to https://www.example.com.
 
 ## Recommended: even more security!
 In addition to the above, paste this at the bottom of your __.htaccess__ file
