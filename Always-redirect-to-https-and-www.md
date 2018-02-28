@@ -1,6 +1,6 @@
-**IMPORTANT: Always create a backup prior to editing anything.**
+**IMPORTANT: Always create a backup prior to editing anything. - You can find the ULTIMATE __.htaccess__ configuration at the end of this page.**
 
-Copy and paste the code below into your .htaccess file
+Copy and paste the code below into your __.htaccess__ file
 - Paste it under the _RewriteEngine on_
 
 ```
@@ -10,7 +10,7 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 ```
-The final htaccess file should look like this
+The __.htaccess__ below redirects your website to __https://www__, and your __.htaccess__ file should look like this
 ```
 Options -Indexes
 ServerSignature Off
@@ -67,7 +67,7 @@ Explanation of what the above htaccess does
 - turns off directory listing // included in WonderCMS by default
 - turns off server signature  // included by default
 - denies access to database.js // included by default
-- creates clean URLS (example.com/?page=home TO example.com/home) // included by default
+- creates clean URLs (example.com/?page=home TO example.com/home) // included by default
 - always redirect to https:// and www on your website
 - a stricter cookie policy,
 - additional XSS protection for when the user has it turned off by default (server side),
