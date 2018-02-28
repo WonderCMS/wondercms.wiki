@@ -6,7 +6,7 @@
 - Your _new-theme_ needs at least two files
   - _theme.php_ -> theme layout and a few simple tags that make WonderCMS work **(explained below line by line)**
   - _style.css_ -> CSS styling for the theme -> has to be in its own css folder
-- optional [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
+- **optional** [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
 
 
 ### 1. Starting with a simple few tags between your `<head> </head>` in theme.php
