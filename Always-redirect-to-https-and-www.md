@@ -1,5 +1,7 @@
 **IMPORTANT: Always create a backup prior to editing anything.**
 
+# Apache
+
 ## Always redirect to `https://www.`
 Copy and paste the code below into your __.htaccess__ file
 - Paste it under the _RewriteEngine on_
@@ -83,4 +85,6 @@ Save the __.htaccess__ file and your website is good to go!
 
 > **Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider to really make sure you can use HTTPS correctly.**
 
-> Note 2: At some point in the future (beginning of 2019), htaccess will be overwritten with the ultimate configuration listed above.
+
+# NGINX
+Check the [official nginx website for instructions on enabling https](http://nginx.org/en/docs/http/configuring_https_servers.html).
