@@ -16,7 +16,8 @@
     - Important because the built in **[one click updater](https://github.com/robiso/wondercms/wiki/One-click-update) overwrites index.php**. Any changes  made to index.php **WILL BE LOST** after clicking "Update".
 2. WonderCMS supports running JavaScript anywhere. Be careful not to paste random/malicious JavaScript code.
 3. Don't upload random SVG files.
-    - WonderCMS supports uploading SVG's which could also contain JavaScript code. Don't get tricked into uploading malicious SVG's. If in doubt, avoid uploading any SVG file extension.
+    - WonderCMS supports uploading SVG's which could also contain JavaScript code.
+    - Don't get tricked into uploading malicious SVG's. If in doubt, avoid uploading any SVG file extension.
 ***
 
 ## Common questions / help
