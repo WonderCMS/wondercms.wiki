@@ -42,7 +42,8 @@ Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
 
 ## THE (final) ULTIMATE htaccess settings
-Your __.htaccess__ file with ALL of the above changes included should look like:
+- IMPORTANT: please make sure your host supports HTTPS for your domain, or this may break your website.
+- Your __.htaccess__ file with ALL of the above changes included should look like:
 ```
 Options -Indexes
 ServerSignature Off
