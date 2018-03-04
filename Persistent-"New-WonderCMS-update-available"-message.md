@@ -2,7 +2,8 @@
 WonderCMS makes two verifications:
 1. Checks the version of your WonderCMS in index.php.
 2. Checks the latest version number from https://github.com/robiso/wondercms/blob/master/version
-3. If those two versions are different, the update message appears.
+3. If those two versions are different, the update message appears. In special cases when this check/comparison can't be made, this message will persist to show up.
+
 
 ### Possible causes and solutions
 1. You are running WonderCMS on a local computer and cURL does have a certificate.
