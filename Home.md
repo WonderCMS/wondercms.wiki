@@ -3,16 +3,20 @@
     Start with some simple do's and don'ts listed below.
 
 ### ✓ DO
-1. Copy the default theme folder and rename it if you are making changes to it.
-    - important because the built in **[one click updater](https://github.com/robiso/wondercms/wiki/One-click-update) overwrites the default theme.php and style.css**.
-2. Create [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) instead of editing index.php.
-3. Always [backup](https://github.com/robiso/wondercms/wiki/Backup-all-files) before updating.
-4. If you are running WonderCMS on a local machine, install a certificate to avoid [the persistent "Update" message error](https://github.com/robiso/wondercms/wiki/Persistent-%22New-WonderCMS-update-available%22-message).
-5. [Check how to make your website even more secure](https://github.com/robiso/wondercms/wiki/Always-redirect-to-https-and-www#the-final-ultimate-htaccess-settings).
+1. Change the default password and login URL immediately after setting up WonderCMS.
+2. Always [backup](https://github.com/robiso/wondercms/wiki/Backup-all-files) before updating.
+3. Install themes and plugins only from the official website: https://wondercms.com
+4. [Check how to make your website even more secure](https://github.com/robiso/wondercms/wiki/Always-redirect-to-https-and-www#the-final-ultimate-htaccess-settings) - for Apache users.
+5. Create [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) instead of editing index.php.
+6. If you are running WonderCMS on a local machine, install a certificate to avoid [the persistent "Update" message error](https://github.com/robiso/wondercms/wiki/Persistent-%22New-WonderCMS-update-available%22-message).
+
 
 ### ✗ DON'T
 1. **Don't edit index.php**.
     - Important because the built in **[one click updater](https://github.com/robiso/wondercms/wiki/One-click-update) overwrites index.php**. Any changes  made to index.php **WILL BE LOST** after clicking "Update".
+2. WonderCMS supports running JavaScript anywhere. Be careful not to paste random/malicious JavaScript code.
+3. Don't upload random SVG files.
+    - WonderCMS supports uploading SVG's which could also contain JavaScript code. Don't get tricked into uploading malicious SVG's. If in doubt, avoid uploading any SVG file extension.
 ***
 
 ## Common questions / help
