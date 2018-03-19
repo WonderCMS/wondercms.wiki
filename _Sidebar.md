@@ -7,9 +7,10 @@
 * [[5 file structure]]
 * [[List of all functions]]
 * [[List of hooks]]
+* [[All security features described]]
 ***
 
-**How to**
+**Basic how to's**
 * [[Always redirect to https and www]]
 * [[Additional security configuration(s)]]
 * [[Add SRI tags to your theme libraries]]
@@ -30,11 +31,25 @@
 * [[Update]]
 ***
 
-**Theme**
+**Themes**
 * [[Add favicon]]
 * [[Create theme in 8 easy steps]]
 * [[Theme tags]]
 * [[Update theme to work with WonderCMS 2.0.0]]
+***
+
+**Plugins**
+* Quick intro on creating plugins and [[List of hooks]]
+***
+
+**Security**
+* [[All security features described]]
+* [[Always redirect to https and www]]
+* [[Additional security configuration(s)]]
+* [[Add SRI tags to your theme libraries]]
+* [[Change default login URL]]
+* [[Change default password]]
+* [[Reset password]]
 ***
 
 **Features description**
