@@ -45,6 +45,7 @@ Header set Referrer-Policy: strict-origin-when-cross-origin
 
 ## THE (final) ULTIMATE htaccess settings
 **IMPORTANT: please contact your host and make sure your website supports https or the below htaccess MAY BREAK YOUR WEBSITE. Always backup!**
+- This works best if WonderCMS is installed at the root of your website (not in a folder).
 - Your __.htaccess__ file with ALL of the above changes included should look like:
 ```
 Header set Strict-Transport-Security "max-age=31536000" env=HTTPS
