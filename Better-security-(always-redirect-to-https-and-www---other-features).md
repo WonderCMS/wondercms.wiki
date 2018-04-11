@@ -1,6 +1,13 @@
-**IMPORTANT: Always create a backup prior to editing anything.**
+- **IMPORTANT: contact your host and make sure your website supports the HTTPS://www redirect or activating this MAY BREAK YOUR WEBSITE. Always backup first!**
+- **Works best if WonderCMS is installed at the root of your website (not in a subfolder).**
 
 # Apache
+
+## Turning ON the HTTPS and www redirect (+ safer mode)
+To activate the HTTPS redirect, click the ON switch in Settings->Security
+
+
+
 
 ## Always redirect to `https://www.`
 Copy and paste the code below into your __.htaccess__ file
@@ -44,10 +51,12 @@ Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
 
 ## THE (final) ULTIMATE htaccess settings
-**IMPORTANT: please contact your host and make sure your website supports https or the below htaccess MAY BREAK YOUR WEBSITE. Always backup!**
-
+### Turning ON the HTTPS and www redirect (+ safer mode)
+To activate the HTTPS redirect, click the ON switch in Settings->Security
 - **Works best if WonderCMS is installed at the root of your website (not in a subfolder).**
-- The __.htaccess__ file with ALL of the above changes included should look like:
+- **IMPORTANT: contact your host and make sure your website supports HTTPS://www or the below htaccess MAY BREAK YOUR WEBSITE. Always backup first!**
+
+The __.htaccess__ file with ALL of the above changes will look like:
 ```
 Header set Strict-Transport-Security "max-age=31536000" env=HTTPS
 Options -Indexes
@@ -71,7 +80,7 @@ Header always set X-Content-Type-Options: nosniff
 Header always append X-Frame-Options SAMEORIGIN
 Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
-Explanation of what the above __.htaccess__ does
+Explanation of what the the __.htaccess__ does
 - turns off directory listing // included in WonderCMS by default
 - turns off server signature  // included by default
 - denies access to database.js // included by default
