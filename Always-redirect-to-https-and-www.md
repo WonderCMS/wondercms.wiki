@@ -50,6 +50,8 @@ Header set Referrer-Policy: strict-origin-when-cross-origin
 - The __.htaccess__ file with ALL of the above changes included should look like:
 ```
 Header set Strict-Transport-Security "max-age=31536000" env=HTTPS
+Header set Cache-Control "max-age=2628000, public"
+
 Options -Indexes
 ServerSignature Off
 RewriteEngine on
@@ -82,6 +84,7 @@ Explanation of what the above __.htaccess__ does
 - MIME type sniffing prevention,
 - iframes to be allowed only from the same origin and a
 - stricter referrer policy
+- 30 day cache policy
 
 Save the __.htaccess__ file and your website is good to go!
 
