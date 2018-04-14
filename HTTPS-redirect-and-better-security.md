@@ -1,11 +1,11 @@
-# Apache HTTPS redirect and enhanced security mode
+# Apache HTTPS redirect + "secure/safe" mode
 
 ## Important: read before turning this feature ON!
 - Contact your host and make sure your website supports the HTTPS://www redirect or activating this **MAY BREAK YOUR WEBSITE. Always backup first!**
 - The HTTPS feature works best if WonderCMS is installed at the root of your website (not in a subfolder).
 - To turn on the `HTTPS://www` redirect, go to Settings -> Security and the click "ON" button.
 
-## What happens when you turn ON the https redirect and secure mode
+## What happens when you turn ON the https redirect and secure/safer mode
 The server htaccess file will be overwritten with the below bolded features.
 - turns off directory listing // included in WonderCMS by default
 - turns off server signature  // included by default
