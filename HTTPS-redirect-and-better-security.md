@@ -1,0 +1,55 @@
+# Apache HTTPS redirect and enhanced security mode
+
+## Important: read before turning this feature ON!
+- Contact your host and make sure your website supports the HTTPS://www redirect or activating this **MAY BREAK YOUR WEBSITE. Always backup first!**
+- The HTTPS feature works best if WonderCMS is installed at the root of your website (not in a subfolder).
+- To turn on the `HTTPS://www` redirect, go to Settings -> Security and the click "ON" button.
+
+## What happens when you turn ON the https redirect and secure mode
+The server htaccess file will be overwritten with the below bolded features.
+- turns off directory listing // included in WonderCMS by default
+- turns off server signature  // included by default
+- denies access to database.js // included by default
+- creates clean URLs (example.com/?page=home TO example.com/home) // included by default
+- **always redirect to `https://www` on your website**
+- **a stricter cookie policy**
+- **additional XSS protection for when the user has it turned off by default (server side)**
+- **MIME type sniffing prevention**
+- **iframes to be allowed only from the same origin**
+- **a stricter referrer policy**
+
+
+
+The final overwritten (htaccess file) when turning this feature ON will look like:
+
+```
+Header set Strict-Transport-Security "max-age=31536000" env=HTTPS
+Header set Cache-Control "max-age=2628000, public"
+
+Options -Indexes
+ServerSignature Off
+RewriteEngine on
+
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
+RewriteRule database.js - [F]
+
+Header always edit Set-Cookie (.*) "$1; HTTPOnly"
+Header always set X-XSS-Protection "1; mode=block"
+Header always set X-Content-Type-Options: nosniff
+Header always append X-Frame-Options SAMEORIGIN
+Header set Referrer-Policy: strict-origin-when-cross-origin
+```
+
+> **Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider to really make sure you can use HTTPS correctly.**
+
+
+# NGINX
+Check the [official nginx website for instructions on enabling https](http://nginx.org/en/docs/http/configuring_https_servers.html).
