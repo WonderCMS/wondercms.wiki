@@ -1,12 +1,17 @@
-Better security mode works on Apache servers / hosting packages (but there are some external instructions for NGINX at the bottom of this page).
+Better security mode works on Apache servers / hosting packages (but there are some external instructions for tuning NGINX at the bottom of this page).
 
 ## Important: read before turning this feature ON!
-- Contact your host and make sure your website supports the HTTPS://www redirect or activating this **MAY BREAK YOUR WEBSITE. Always backup first!**
+- **Create a backup** of your website (Settings -> Security) before doing any changes.
+- Contact your host and make sure your website supports the HTTPS://www redirect or activating this **MAY BREAK YOUR WEBSITE**. Also check you have a valid HTTPS certificate.
 - The HTTPS redirect feature works best if WonderCMS is installed at the root of your website (not in a subfolder).
 - To turn on better security mode, go to Settings -> Security and the click "ON" button.
+- It make take some time for changes to be affected.
 
-## What happens when you turn ON the https redirect and secure/safer mode
-The server htaccess file will be overwritten with the below bolded features.
+_If anything goes wrong and you cannot access your website normally after activating this feature: open the 
+"htaccess" file on your server and replace all content with the default htaccess: https://github.com/robiso/wondercms/blob/master/.htaccess_
+
+## What happens when you turn ON better security mode
+Yuur server htaccess file will be overwritten with the below bolded features.
 - turns off directory listing // included in WonderCMS by default
 - turns off server signature  // included by default
 - denies access to database.js // included by default
@@ -47,8 +52,6 @@ Header always set X-Content-Type-Options: nosniff
 Header always append X-Frame-Options SAMEORIGIN
 Header set Referrer-Policy: strict-origin-when-cross-origin
 ```
-
-> **Note 1: Make sure you have a valid certificate to avoid any errors. You can check this with your hosting provider to really make sure you can use HTTPS correctly.**
 
 
 # NGINX
