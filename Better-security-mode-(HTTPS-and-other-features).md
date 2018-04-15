@@ -11,7 +11,7 @@ _If anything goes wrong and you cannot access your website normally after activa
 "htaccess" file on your server and replace all content with the default htaccess: https://github.com/robiso/wondercms/blob/master/.htaccess_
 
 ## What happens when you turn ON better security mode
-Yuur server htaccess file will be overwritten with the below bolded features.
+Your server htaccess file will be overwritten with the below bolded features.
 - turns off directory listing // included in WonderCMS by default
 - turns off server signature  // included by default
 - denies access to database.js // included by default
