@@ -1,4 +1,3 @@
-# Better security mode
 Better security mode works on Apache servers / hosting packages (but there are some external instructions for NGINX at the bottom of this page).
 
 ## Important: read before turning this feature ON!
