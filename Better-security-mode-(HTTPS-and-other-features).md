@@ -2,10 +2,10 @@ _Better security mode works on Apache servers / hosting packages (but there are 
 
 ## Important: read before turning this feature ON
 - **Create a backup** of your website (Settings -> Security) before making any changes.
-- Contact your host and make sure your website supports the included HTTPS://www redirect or activating this **MAY BREAK YOUR WEBSITE**. Also check you have a valid HTTPS certificate.
 - The HTTPS redirect feature works best if WonderCMS is installed at the root of your website (not in a subfolder).
+- Contact your host and make sure your website supports the included HTTPS://www redirect or activating this **MAY BREAK YOUR WEBSITE**. Also check you have a valid HTTPS certificate.
 - To turn on better security mode, go to Settings -> Security and the click "ON" button.
-- It may take some time for changes to be affected.
+- It may take some time for changes take effect.
 
 _If anything goes wrong and you cannot access your website normally after activating this feature: open the 
 "htaccess" file on your server and replace all content with the default htaccess: https://github.com/robiso/wondercms/blob/master/.htaccess_
