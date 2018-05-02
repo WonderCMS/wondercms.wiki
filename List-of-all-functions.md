@@ -1,4 +1,4 @@
-## List of all (46) PHP functions
+## List of all (47) PHP functions
 
 `addListener($hook, $functionName)`
 
@@ -9,6 +9,8 @@
 `asset($location)`
 
 `backupAction()`
+
+`betterSecurityAction()`
 
 `block($key)`
 
