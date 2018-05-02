@@ -15,6 +15,7 @@
 * [[Additional security configuration(s)]]
 * [[Add SRI tags to your theme libraries]]
 * [[Backup all files]]
+* [[Better security mode (HTTPS and other features)]]
 * [[Create theme in 8 easy steps]]
 * [[Change default login URL]]
 * [[Change default password]]
