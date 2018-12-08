@@ -14,6 +14,15 @@ if(pathinfo($_SERVER["REQUEST_URI"], PATHINFO_EXTENSION)) {
     include 'index.php';
 }
 ```
+
+And run:
+```php -S localhost:8090 router.php```
+
+For proper logout:
+Modify ```'logout&token='``` to ```'logout?token='``` in the index.php
+
+***
+
     NOTE: This is not an official functionality from WonderCMS and is intended for local use only.
 
 Credits for tutorial: @jellehak (thank you!)
