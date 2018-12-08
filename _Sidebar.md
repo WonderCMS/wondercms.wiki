@@ -30,6 +30,7 @@
 * [[Reset password]]
 * [[Restore backup]]
 * [[Update]]
+* [[PHP built in server]]
 ***
 
 **Themes**
