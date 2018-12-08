@@ -19,10 +19,10 @@ And run:
 ```php -S localhost:8090 router.php```
 
 For proper logout:
-Modify ```'logout&token='``` to ```'logout?token='``` in the index.php
+Modify ```'logout&token='``` to ```'logout?token='``` in the index.php **(Warning: this step has to be repeated each time WonderCMS is updated).**
 
 ***
 
-    NOTE: This is not an official functionality from WonderCMS and is intended for local use only.
+    NOTE: This is not official functionality from WonderCMS and is intended for local use only.
 
 Credits for tutorial: @jellehak
