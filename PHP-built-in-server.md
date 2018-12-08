@@ -25,4 +25,4 @@ Modify ```'logout&token='``` to ```'logout?token='``` in the index.php
 
     NOTE: This is not an official functionality from WonderCMS and is intended for local use only.
 
-Credits for tutorial: @jellehak (thank you!)
+Credits for tutorial: @jellehak
