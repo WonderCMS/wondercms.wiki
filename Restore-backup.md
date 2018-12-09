@@ -9,3 +9,6 @@
 #### If any errors occur after restoring a backup
   - set 755 permissions to all folders
   - set 644 permissions to all files
+
+### Delete backups regularly to avoid large ZIP backup files
+Backing up your website while there are existing backups on your server can lead to longer wait times for the backup to be generated and downloaded. This happens because you are essentially backing up all previous backups and the final backup ZIP file results in being humongous in size.
