@@ -1,15 +1,15 @@
 ## Default database.js
-- JSON format
-- database.js file is created/generated the first time your website is visited
+- **database.js** file is generated the first time you visit your website
+- database.js is structured in JSON
 ```
 {
     "config": {
-        "dbVersion": "2.4.0",
+        "dbVersion": "2.6.0",
         "siteTitle": "Website title",
         "theme": "default",
         "defaultPage": "home",
         "login": "loginURL",
-        "password": "$2y$10$EQxvjQH2YLo73qkA58gTRONDD\/japo\/Hg1g2qxVkY883g1xRjWLkG",
+        "password": "$2y$10$PiPyXrTMnM0R9TyYKtwLAevXju09kueD3OhA7kXV.0xJ3IWZrl7.O",
         "menuItems": {
             "0": {
                 "name": "Home",
@@ -24,6 +24,12 @@
         }
     },
     "pages": {
+        "404": {
+            "title": "404",
+            "keywords": "404",
+            "description": "404",
+            "content": "Sorry, page not found. :("
+        },
         "home": {
             "title": "Home",
             "keywords": "Keywords, are, good, for, search, engines",
