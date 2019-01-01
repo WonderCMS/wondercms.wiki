@@ -96,9 +96,9 @@
 
 `updateAction()`
 
-`updateAction()`
-
 `updateDBVersion()`
+
+`uploadFileAction()`
 
 `url($location = '')`
 
