@@ -1,6 +1,6 @@
 ## Default database.js
 - **database.js** file is generated the first time you visit your website
-- database.js is structured in JSON
+  - structured in JSON
 ```
 {
     "config": {
