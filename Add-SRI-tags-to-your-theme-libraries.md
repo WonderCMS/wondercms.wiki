@@ -1,7 +1,7 @@
 # SRI (Subresource Integrity) - 3 steps for more security
 - If you're using the default theme, there's no need to make any changes.
 
-### In your theme.php, make the following changes (for custom themes)
+### If you're using a custom theme, open theme.php and make the following changes
 ----
 
 `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">`
