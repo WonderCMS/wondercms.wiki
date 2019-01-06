@@ -9,4 +9,4 @@ To run WonderCMS on NGINX - [editing server config is required as shown here](ht
 
 To run WonderCMS on IIS - [editing of web.config is required as shown here](https://github.com/robiso/wondercms/wiki/IIS-server-config).
 
-     WonderCMS will also run on lower PHP versions (5.5+), but it's highly inadvisable, as it's unsupported.
+_WonderCMS will also run on lower PHP versions (5.5+), but it's highly inadvisable, as it's unsupported._
