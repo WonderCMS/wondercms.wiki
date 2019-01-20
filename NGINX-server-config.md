@@ -2,7 +2,7 @@ Paste the below code into your NGINX server config file **nginx.conf**
 
 Replace the `server_name` with your actual domain and the `root` path with your actual path where WonderCMS is installed.
 
-```
+~~~nginx
 server {
         listen 80;
         # adapt to your server name
@@ -35,7 +35,7 @@ server {
             # fastcgi_pass 127.0.0.1:9000;
         }
     }
-```
+~~~
 
 The code above replicates Apache's htaccess functionality with the power of your NGINX server config. Since NGINX doesn't have the "traditional" htaccess file, this is necessary to make WonderCMS work properly.
 
