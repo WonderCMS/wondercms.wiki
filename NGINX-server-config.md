@@ -1,17 +1,38 @@
 Paste the below code into your NGINX server config file - **nginx.conf**
 
 ```
-location ~ database.js {
-	return 403;
-}
+server {
+        listen 80;
+        # adapt to your server name
+        server_name www.wonder-example.com;
+        # adapt the path
+        root /var/www/wondercms;
+        index index.php;
+        # prevent directory listing
+        autoindex off;
 
-autoindex off;
+        # rewrite url to make it pretty
+        location / {
+            if (!-e $request_filename) {
+                rewrite ^/(.+)$ /index.php?page=$1 last;
+            }
+        }
 
-location / {
-	if (!-e $request_filename) {
-		rewrite ^/(.+)$ /index.php?page=$1 last;
-	}
-}
+        # prevent access to database.js
+        location ~ database.js {
+            return 403;
+        }
+
+        # use php-fpm for dealing with php files
+        location ~ \.php(/|$) {
+            # this could also be called fastcgi_params depending on your distribution
+            include fastcgi.conf;
+            # using unix socket
+            fastcgi_pass unix:/run/php-fpm/php-fpm.sock;
+            # uncomment (and comment the one above) if you are using the TCP port 9000 for php-fpm
+            # fastcgi_pass 127.0.0.1:9000;
+        }
+    }
 ```
 
 The code above replicates Apache's htaccess functionality with the power of your NGINX server config. Since NGINX doesn't have the "traditional" htaccess file, this is necessary to make WonderCMS work properly.
