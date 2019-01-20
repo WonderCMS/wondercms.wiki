@@ -6,6 +6,7 @@
 * [[Requirements]]
 * [[5 file structure]]
 * [[List of hooks]]
+* [[List of all functions]]
 * [[All security features described]]
 ***
 
