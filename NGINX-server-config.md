@@ -1,5 +1,7 @@
 Paste the below code into your NGINX server config file **nginx.conf**
 
+Replace the `server_name` with your actual domain and the `root` path with your actual path where WonderCMS is installed.
+
 ```
 server {
         listen 80;
