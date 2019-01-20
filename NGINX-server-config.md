@@ -1,4 +1,4 @@
-Paste the below code into your NGINX server config file - **nginx.conf**
+Paste the below code into your NGINX server config file **nginx.conf**
 
 ```
 server {
