@@ -40,3 +40,5 @@ The code above replicates Apache's htaccess functionality with the power of your
 ***
 **NOTE: The code above is required to deny access to database.js and make clean URL's which are SEO friendly.**
 ***
+
+Thanks for @NicolasCARPi for providing a neat solution!
