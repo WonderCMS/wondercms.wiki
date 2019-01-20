@@ -1,7 +1,7 @@
 ## Default database.js
 - **database.js** file is generated the first time you visit your website
   - structured in JSON
-```
+~~~json
 {
     "config": {
         "dbVersion": "2.6.0",
@@ -52,4 +52,4 @@
         }
     }
 }
-```
+~~~
