@@ -5,7 +5,6 @@
 * [[One step install]]
 * [[Requirements]]
 * [[5 file structure]]
-* [[List of all functions]]
 * [[List of hooks]]
 * [[All security features described]]
 ***
