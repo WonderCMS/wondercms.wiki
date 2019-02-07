@@ -2,10 +2,12 @@
 - Each plugin has to be in it's own folder (example.com/plugins/**pluginFolderName**/).
 - Each plugin can have unlimited number of files.
 - WonderCMS will automatically include your plugin and plugin files.
+- Make sure your main PHP plugin file is named the same as the directory it's in.
+  - If your plugin name is test, the plugin folder should be "_test_" and the main PHP file should be _test.php_.
 
 ### List of available hooks/listeners
 - Listeners are used for attaching your functions to different parts of WonderCMS.
-- These hooks can be used inside your plugin PHP files (example.com/plugins/pluginFolderName/**myPluginFileName.php**).
+- These hooks can be used inside your plugin PHP files (example.com/plugins/pluginFolderName/**pluginFolderName.php**).
 ```
  wCMS::addListener('page', 'yourFunctionName'); // attach your function to the page
  wCMS::addListener('js', 'yourFunctionName'); // can be used for additional JavaScript
