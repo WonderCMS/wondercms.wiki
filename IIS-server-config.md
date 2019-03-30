@@ -7,6 +7,7 @@ Stack Overflow answer: https://stackoverflow.com/questions/13921458/how-to-enabl
 To ensure the theme/plugin installing works: https://stackoverflow.com/questions/14987857/what-exactly-is-cacert-pem-for
 
 ## 4. Apply the following rules to your web.config
+If you have other configs in your web.config, you can simply copy/paste the specific `<rules>` and not the whole block of code.
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
