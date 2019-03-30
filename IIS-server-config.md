@@ -80,6 +80,8 @@ To ensure the theme/plugin installing works: https://stackoverflow.com/questions
 </configuration>
 ```
 **NOTE: The code above is required to deny access to database.js and create clean URL's which are SEO friendly.**
-It also allows for some formats to be uploaded
+
+It also allows for some formats to be uploaded.
+
 The code above replicates Apache's htaccess functionality with the power of your IIS web.config (server config file). Since IIS doesn't have the "traditional" htaccess file, this is necessary to make WonderCMS work properly.
 ***
