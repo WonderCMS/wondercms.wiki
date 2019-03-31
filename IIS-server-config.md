@@ -6,6 +6,9 @@ Stack Overflow answer: https://stackoverflow.com/questions/13921458/how-to-enabl
 ## 3. Make sure there's a certificate installed on the server
 To ensure the theme/plugin installing works: https://stackoverflow.com/questions/14987857/what-exactly-is-cacert-pem-for
 
+Download the https://curl.haxx.se/ca/cacert.pem file and save it somewhere.
+>update php.ini --  add curl.cainfo = "PATH_TO/cacert.pem"
+
 ## 4. Apply the following rules to your web.config
 If you have other configs in your web.config, you can simply copy/paste the specific `<rules>` and not the whole block of code.
 ```
