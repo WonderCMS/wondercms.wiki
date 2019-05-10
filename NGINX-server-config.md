@@ -1,4 +1,4 @@
-Paste the below code into your NGINX server config file **nginx.conf**
+Paste the below code into your NGINX server config file `/etc/nginx/nginx.conf` or the config file in `/etc/nginx/site-available/wondercms.conf` (and enable it with a symlink in the `site-enabled` folder).
 
 Replace the `server_name` with your actual domain and the `root` path with your actual path where WonderCMS is installed.
 
