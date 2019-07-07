@@ -9,7 +9,7 @@
 `<?=wCMS::block('yourEditableBlockName')?>`
 
 ### Creating regular (dynamic) editable areas for a specific page with a plugin
-1. Download the [additional contents plugin](https://github.com/robiso/wondercms-plugins/releases/download/additional-contents/addition_contents.zip), unzip and upload to your plugins folder.
+1. Download the [additional contents plugin](https://github.com/robiso/wondercms-plugins/tree/master/plugins/addition_contents), unzip and upload to your plugins folder.
 2. A green "+" will appear once logged in, enabling you to create new editable areas easily and additionally hide/show them for each page.
 
 ### Creating (static) editable blocks with functions.php
