@@ -22,6 +22,7 @@
 * [[Create new editable areas or editable blocks]]
 * [[Edit the 404 page]]
 * [[Get data from database]]
+* [[Set data to database]]
 * [[Hide page from menu]]
 * [[IIS server config]]
 * [[Login]]
