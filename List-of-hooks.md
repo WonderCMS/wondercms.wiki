@@ -1,9 +1,8 @@
 ### Creating a plugin is easy
-- Each plugin has to be in it's own folder (example.com/plugins/**pluginFolderName**/).
-- Each plugin can have unlimited number of files.
-- WonderCMS will automatically include your plugin and plugin files.
-- Make sure your main PHP plugin file is named the same as the directory it's in.
-  - If your plugin name is test, the plugin folder should be "_test_" and the main PHP file should be _test.php_.
+- Your plugin folder must reside in the `plugins` folder (example.com/plugins/**plugin-name**).
+- **IMPORTANT:** `plugin-name.php` must have the same name as the plugin folder name.
+  - For example, if your plugin folder name is `plugin-name`, then the main file should also be `plugin-name.php`.
+- WonderCMS will automatically include your plugin.
 
 ### List of available hooks/listeners
 - Listeners are used for attaching your functions to different parts of WonderCMS.
@@ -18,7 +17,7 @@
  wCMS::addListener('footer', 'yourFunctionName');
 ```
 
-## Simple plugin example: [hits counter plugin](https://github.com/robiso/wondercms-plugins/blob/master/plugins/hits-counter/hits-counter.php)
+## Plugin example: [hits counter](https://github.com/robiso/wondercms-plugins/blob/master/plugins/hits-counter/hits-counter.php)
 
 ## How do I make my plugin downloadable by others?
 - Create a ZIP file of your plugin folder. If your plugin folder is "myAwesomePlugin", create a ZIP file of the "myAwesomePlugin" folder.
