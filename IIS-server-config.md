@@ -23,6 +23,11 @@ If you have other configs in your web.config, you can simply copy/paste the spec
                     <conditions logicalGrouping="MatchAll" trackAllCaptures="false" />
                     <action type="Rewrite" url="/-" />
                 </rule>
+                <rule name="rule block browse cache">
+                    <match url="cache.json" />
+                    <conditions logicalGrouping="MatchAll" trackAllCaptures="false" />
+                    <action type="Rewrite" url="/-" />
+                </rule>
                 <rule name="Allow plugin" stopProcessing="true">
                     <match url="plugins/" />
                     <conditions logicalGrouping="MatchAll" trackAllCaptures="false" />
@@ -83,7 +88,7 @@ If you have other configs in your web.config, you can simply copy/paste the spec
     </system.webServer>
 </configuration>
 ```
-**NOTE: The code above is required to deny access to database.js and create clean URL's which are SEO friendly.**
+**NOTE: The code above is required to deny access to database.js, cache.json and create clean URL's which are SEO friendly.**
 
 It also allows for some formats to be uploaded.
 
