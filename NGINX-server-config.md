@@ -25,6 +25,10 @@ server {
             return 403;
         }
 
+        location ~ cache.json {
+            return 403;
+        }
+
         # use php-fpm for dealing with php files
         location ~ \.php(/|$) {
             # this could also be called fastcgi_params depending on your distribution
@@ -40,7 +44,7 @@ server {
 The code above replicates Apache's htaccess functionality with the power of your NGINX server config. Since NGINX doesn't have the "traditional" htaccess file, this is necessary to make WonderCMS work properly.
 
 ***
-**NOTE: The code above is required to deny access to database.js and make clean URL's which are SEO friendly.**
+**NOTE: The code above is required to deny access to database.js, cache.json and make clean URL's which are SEO friendly.**
 ***
 
 Thanks for @NicolasCARPi for providing a neat solution!
