@@ -9,7 +9,7 @@
 - **optional** [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
 
 
-### 1. Starting with a simple few tags between your `<head> </head>` in theme.php
+## 1. Starting with a simple few tags between your `<head> </head>` in theme.php
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -40,17 +40,18 @@
 >  - `<?=wCMS::css()?>` includes the admin settings panel CSS
 
 
-### 2. Right after starting `<body>`
+## 2. Right after starting `<body>`, insert the alerts and settings funcions.
 ```
 <body>
-	<?=wCMS::alerts()?>
 	<?=wCMS::settings()?>
+	<?=wCMS::alerts()?>
+
 ```
->  - `<?=wCMS::alerts()?>` displays messages such as updates, changing the default login URL and default password
 >  - `<?=wCMS::settings()?>` displays the admin settings panel once you're logged in
+>  - `<?=wCMS::alerts()?>` displays messages such as updates, changing the default login URL and default password
 
 
-### 3. Menu / navigation
+## 3. Menu / navigation
 ```
 	<?=wCMS::menu()?>
 ```
@@ -58,25 +59,25 @@
 >  - WonderCMS automatically assigns id="active" to the current active page for easier styling (example `<li><a href="//example.com/home" id="active">home</a></li>`)
 
 
-### 4. Main website title
+## 4. Main website title
 ```
 	<?=wCMS::get('config','siteTitle')?>
 ```
 >  - `<?=wCMS::get('config','siteTitle')?>` returns the main website title
 
-### 5. Main editable area
+## 5. Main editable area
 ```
 	<?=wCMS::page('content')?>
 ```
 >  - `<?=wCMS::page('content')?>` returns the content for current page
 
-### 6. Extra editable area
+## 6. Extra editable area
 ```
 	<?=wCMS::block('subside')?>
 ```
 >  - `<?=wCMS::block('subside')?>` returns the static content and is visible on all pages
 
-### 7. Footer 
+## 7. Footer 
 ```
 	<?=wCMS::footer()?>
 ```
@@ -84,7 +85,7 @@
 >  - `<?=wCMS::footer()?>` also returns your login link, but if your login URL is set to default (loginURL) - which is not recommended.
 
 
-### 8. Additional scripts before closing the `</body>`
+## 8. Additional scripts before closing the `</body>`
 ```
 	<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
 	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
@@ -96,5 +97,5 @@
 > - `<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>` bootstrap.js minimized, required for animations
 > - `<?=wCMS::js()?>` returns the admin JavaScript functionality which is required for saving content
 
-## Your first theme is ready!
+# Your first theme is ready!
 Don't forget to create style.css as mentioned in step 3 under Theme rules.
