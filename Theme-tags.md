@@ -1,5 +1,5 @@
 ## Necessary and vital tags for creating a basic theme (WonderCMS 3.0.0 and above)
-- `<? global $Wcms ?>` - ** system class **
+- `<? global $Wcms ?>` - **system class**
 - `<?= $Wcms->settings()?>` - **returns the settings panel**
 - `<?= $Wcms->alerts()?>` - **returns alerts and success/error messages**
 - `<?= $Wcms->page('content')?>` - **returns current page content**
