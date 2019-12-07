@@ -4,6 +4,27 @@
   - For example, if your plugin folder name is `plugin-name`, then the main file should also be `plugin-name.php`.
 - WonderCMS will automatically include your plugin.
 
+# WonderCMS and 3.0.0 and above
+### List of available hooks/listeners
+- Listeners are used for attaching your functions to different parts of WonderCMS.
+- These hooks can be used inside your plugin PHP files (example.com/plugins/pluginFolderName/**pluginFolderName.php**).
+```
+ $Wcms->addListener('page', 'yourFunctionName'); // attach your function to the page
+ $Wcms->addListener('js', 'yourFunctionName'); // can be used for additional JavaScript
+ $Wcms->addListener('css', 'yourFunctionName'); // can be used for additional CSS
+ $Wcms->addListener('settings', 'yourFunctionName');
+ $Wcms->addListener('menu', 'yourFunctionName');
+ $Wcms->addListener('getMenuSettings', 'yourFunctionName');
+ $Wcms->addListener('footer', 'yourFunctionName');
+```
+
+## Plugin example: [hits counter](https://github.com/robiso/hits-counter/hits-counter.php)
+
+## How do I make my plugin downloadable by others?
+- A few simple steps with the help [Custom repositories]]
+
+
+# WonderCMS 2.7.0 and older versions
 ### List of available hooks/listeners
 - Listeners are used for attaching your functions to different parts of WonderCMS.
 - These hooks can be used inside your plugin PHP files (example.com/plugins/pluginFolderName/**pluginFolderName.php**).
