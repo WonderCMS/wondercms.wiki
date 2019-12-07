@@ -1,4 +1,4 @@
-### Creating a plugin is easy
+## Creating a plugin
 - Your plugin folder must reside in the `plugins` folder (example.com/plugins/**plugin-name**).
 - **IMPORTANT:** `plugin-name.php` must have the same name as the plugin folder name.
   - For example, if your plugin folder name is `plugin-name`, then the main file should also be `plugin-name.php`.
@@ -21,8 +21,7 @@
 ## Plugin example: [hits counter](https://github.com/robiso/hits-counter/hits-counter.php)
 
 ## How do I make my plugin downloadable by others?
-- A few simple steps with the help [Custom repositories]]
-
+- A few simple steps with the help of [Custom repositories](https://github.com/robiso/wondercms/wiki/Custom-repositories)
 
 # WonderCMS 2.7.0 and older versions
 ### List of available hooks/listeners
