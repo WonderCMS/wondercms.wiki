@@ -1,6 +1,6 @@
 #### A list of all theme tags can be found [here](https://github.com/robiso/wondercms/wiki/Theme-tags).
 
-## Theme rules
+## Theme guidelines
 - Every theme needs to have its own folder. For this example we'll create a theme folder called _new-theme_.
 - Your _new-theme_ folder needs to be in the themes folder.
 - Your _new-theme_ needs at least two files
