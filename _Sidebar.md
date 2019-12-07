@@ -11,16 +11,11 @@
 ***
 
 **Basic how to's**
-* [[Always redirect to https and www]]
-* [[Additional security configuration(s)]]
-* [[Add SRI tags to your theme libraries]]
 * [[Backup all files]]
-* [[Better security mode (HTTPS and other features)]]
-* [[Create theme in 8 easy steps]]
 * [[Change default login URL]]
 * [[Change default password]]
 * [[Create new editable areas or editable blocks]]
-* [[Edit the 404 page]]
+* [[Edit 404 page]]
 * [[Get data from database]]
 * [[Set data to database]]
 * [[Hide page from menu]]
@@ -35,10 +30,12 @@
 ***
 
 **Themes**
+* [[Create theme in 8 easy steps]]
 * [[Add favicon]]
 * [[Create theme in 8 easy steps]]
 * [[Theme tags]]
 * [[Update theme to work with WonderCMS 2.0.0]]
+* [[Update theme to work with WonderCMS 3.0.0]]
 ***
 
 **Plugins**
@@ -47,12 +44,11 @@
 
 **Security**
 * [[All security features described]]
+* [[Add SRI tags to your theme libraries]]
 * [[Always redirect to https and www]]
 * [[Additional security configuration(s)]]
 * [[Add SRI tags to your theme libraries]]
-* [[Change default login URL]]
-* [[Change default password]]
-* [[Reset password]]
+* [[Better security mode (HTTPS and other features)]]
 ***
 
 **Features description**
