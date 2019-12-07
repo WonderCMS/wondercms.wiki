@@ -45,6 +45,7 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
 RewriteRule database.js - [F]
+RewriteRule cache.json - [F]
 
 Header always edit Set-Cookie (.*) "$1; HTTPOnly"
 Header always set X-XSS-Protection "1; mode=block"
@@ -56,3 +57,16 @@ Header set Referrer-Policy: strict-origin-when-cross-origin
 
 # NGINX
 Check the [official nginx website for instructions on enabling https](http://nginx.org/en/docs/http/configuring_https_servers.html).
+
+
+## Default htaccess file
+```
+Options -Indexes
+ServerSignature Off
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
+RewriteRule database.js - [F]
+RewriteRule cache.json - [F]
+```
