@@ -1,5 +1,5 @@
 1. Login to your WonderCMS website.
-2. Open the settings panel.
+2. Open the settings panel and select the Security tab.
 3. Find the login URL field.
 4. Change it to anything else.
 5. Bookmark your new login URL.
