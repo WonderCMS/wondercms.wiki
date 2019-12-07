@@ -9,7 +9,7 @@
 
 4. Replace ```<?=wCMS::get('config','siteTitle')?>``` with ```<?= $Wcms->get('config','siteTitle') ?>```
 
-5. Replace ```<?=wCMS::get('config','title')?>```  with ```<?= $Wcms->get('config','title') ?>```
+5. Replace ```<?=wCMS::get('page','title')?>```  with ```<?= $Wcms->get('page','title') ?>```
 
 6. Replace ```<?=wCMS::page('description')?>``` with ```<?= $Wcms->page('description') ?>```
 
