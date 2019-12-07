@@ -8,7 +8,11 @@
   - _style.css_ -> CSS styling for the theme -> has to be in its own css folder
 - **optional** [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) file
 
-# WonderCMS 3.0.0 and above
+
+## How do I make my theme downloadable by others?
+- A few simple steps with the help of [Custom repositories](https://github.com/robiso/wondercms/wiki/Custom-repositories)
+
+# Theme quick start (for WonderCMS 3.0.0 and above)
 ## 1. Starting with a simple few tags between your `<head> </head>` in theme.php
 ```
 <?php global $Wcms ?>
