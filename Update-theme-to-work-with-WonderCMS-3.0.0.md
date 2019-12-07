@@ -7,23 +7,23 @@
 
 3. Replace ```<?= wCMS::asset('css/style.css') ?>``` with ```<?= $Wcms->asset('css/style.css') ?>```
 
-4. Replace ```<?=wCMS::get('config','siteTitle')?>``` with ```<?= $Wcms->get('config','siteTitle')?>```
+4. Replace ```<?=wCMS::get('config','siteTitle')?>``` with ```<?= $Wcms->get('config','siteTitle') ?>```
 
-5. Replace ```<?=wCMS::get('config','title')?>```  with ```<?= $Wcms->get('config','title')?>```
+5. Replace ```<?=wCMS::get('config','title')?>```  with ```<?= $Wcms->get('config','title') ?>```
 
-6. Replace ```<?=wCMS::page('description')?>``` with ```<?= $Wcms->page('description')?>```
+6. Replace ```<?=wCMS::page('description')?>``` with ```<?= $Wcms->page('description') ?>```
 
-7. Replace ```<?=wCMS::page('keywords')?>``` with ```<?= $Wcms->page('keywords')?>```
+7. Replace ```<?=wCMS::page('keywords')?>``` with ```<?= $Wcms->page('keywords') ?>```
 
-8. Replace ```<?=wCMS::alerts()?>``` with ```<?= $Wcms->alerts()?>```
+8. Replace ```<?=wCMS::alerts()?>``` with ```<?= $Wcms->alerts() ?>```
 
-9. Replace ```<?=wCMS::menu()?>``` with ```<?= $Wcms->menu()?>```
+9. Replace ```<?=wCMS::menu()?>``` with ```<?= $Wcms->menu() ?>```
 
 10. Replace ```<?= wCMS::url() ?>``` with ```<?= $Wcms->url() ?>```
 
-11. Replace ```<?=wCMS::page('content')?>``` with ```<?= $Wcms->page('content')?>```
+11. Replace ```<?=wCMS::page('content')?>``` with ```<?= $Wcms->page('content') ?>```
 
-12. Replace ```<?=wCMS::block('subside')?>``` with ```<?= $Wcms->block('subside')?>```
+12. Replace ```<?=wCMS::block('subside')?>``` with ```<?= $Wcms->block('subside') ?>```
 
 13. Replace ```<?=wCMS::footer()?>``` with ```<?= $Wcms->footer() ?>```
 
