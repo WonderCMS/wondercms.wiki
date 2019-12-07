@@ -18,7 +18,7 @@
  $Wcms->addListener('footer', 'yourFunctionName');
 ```
 
-## Plugin example: [hits counter](https://github.com/robiso/hits-counter/hits-counter.php)
+## Plugin example: [hits counter](https://github.com/robiso/hits-counter/blob/master/hits-counter.php)
 
 ## How do I make my plugin downloadable by others?
 - A few simple steps with the help of [Custom repositories](https://github.com/robiso/wondercms/wiki/Custom-repositories)
