@@ -10,7 +10,7 @@
 6. Make sure your new WonderCMS website looks exactly like you want it to. When you're finished and before continuing, **make sure your website is backed up.**
 7. Delete your old WonderCMS website files.
 8. **Final step:**
-- Option 1: Rename your new WonderCMS installation (example.com/upgradeWonderCMS) to where you want the new website displayed (location of your old website).
+- Option 1: Rename your new WonderCMS installation (example.com/updateWonderCMS) to where you want the new website displayed (location of your old website).
 - Option 2: Copy all files from your new WonderCMS to your old location (original) website location.
 9. Your website should be now running on latest WonderCMS version.
 10. If you've used any plugins, download them through Settings->Plugins.
