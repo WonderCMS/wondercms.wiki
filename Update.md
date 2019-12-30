@@ -1,7 +1,7 @@
 ## (How to) Update from version 2.7.0 to 3.0.x
 **Important: Before updating, create a backup of your website.**
 
-1. [Download latest WonderCMS version from the official website](https://www.wondercms.com)
+1. [Download latest WonderCMS version from the official website](https://www.wondercms.com).
 2. Upload and unzip WonderCMS to your server **in a new, temporary folder** (example.com/updateWonderCMS).
 3. If you're using a custom theme, change all the theme tag with the following guide: https://github.com/robiso/wondercms/wiki/Create-theme-in-8-easy-steps and save the changes.
 4. Login to your new WonderCMS website (example.com/updateWonderCMS).
