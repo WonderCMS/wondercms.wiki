@@ -3,7 +3,7 @@
 
 1. [Download latest WonderCMS version from the official website](https://www.wondercms.com).
 2. Upload and unzip WonderCMS to your server **in a new, temporary folder** (example.com/updateWonderCMS).
-3. If you're using a custom theme, change all the theme tag with the following guide: https://github.com/robiso/wondercms/wiki/Create-theme-in-8-easy-steps and save the changes.
+3. If you're using a custom theme, change all the theme tags with the help of following guide: https://github.com/robiso/wondercms/wiki/Create-theme-in-8-easy-steps and save the changes.
 4. Login to your new WonderCMS website (example.com/updateWonderCMS).
 5. Open your old WonderCMS website in a new tab and copy the old content to your new WonderCMS.
 - You can also manually edit the database.js and copy the content over.
