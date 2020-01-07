@@ -19,6 +19,7 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
 RewriteRule database.js - [F]
+RewriteRule cache.json - [F]
 ```
 
 After applying either of these fixes, all URLs should be working properly.
