@@ -5,7 +5,7 @@
 ### ✓ DO
 1. Change the default password and login URL immediately after setting up WonderCMS.
 2. Always [backup](https://github.com/robiso/wondercms/wiki/Backup-all-files) before updating.
-3. Install themes and plugins only from the official website: https://wondercms.com
+3. Install themes and plugins only from sources you trust.
 4. [Check how to turn on "better security mode"](https://github.com/robiso/wondercms/wiki/Always-redirect-to-https-and-www#the-final-ultimate-htaccess-settings) - for Apache and NGINX users.
 5. Create [functions.php](https://github.com/robiso/wondercms/wiki/Optional%3A-functions.php-file) instead of editing index.php.
 6. If you are running WonderCMS on a local machine, install a certificate to avoid [the persistent "Update" message error](https://github.com/robiso/wondercms/wiki/Persistent-%22New-WonderCMS-update-available%22-message).
