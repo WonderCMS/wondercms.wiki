@@ -1,14 +1,10 @@
-# What are "Custom repositories" (WonderCMS 3.x.x and above)
-The "Custom repository" field in the `Settings->Themes` or `Settings->Plugins` enables you to install a theme (or plugin) that is not listed in the official WonderCMS repository.
+# Custom repositories are a way of creating and sharing themes/plugins
+The "Custom repository" field in the `Settings->Themes` or `Settings->Plugins` also enables you to install a theme (or plugin) that is not listed in the official WonderCMS repository.
 
-**It also enables you to serve your theme or plugin to other users.**
+**Repositories are used to serve your theme or plugin to other users.** There are some examples which can be copied at the bottom of this document with some more helpful links.
 
-You can provide your theme/plugin users with a link to your theme or plugin repository. GitHub or GitLab are supported.
-
-# How to create a custom repository - a theme or plugin you can share with the world
+## How to create a custom repository
 As a plugin or theme maintainer, a few files must be provided for the theme/plugin to be correctly installed for WonderCMS users.
-
-Note: There's example repositories which you can use/fork to make it easier at the bottom of this article.
 
 - ## Custom theme repository requirements
   Your repository must include the following files:
@@ -39,9 +35,10 @@ Your theme/plugin should be now listed in the Settings -> Themes/Plugins section
   - This will happen either after 24 hours OR when the users manually click the "Check for updates" button in the Settings panel.
 - When "Update" is clicked, all the users existing theme/plugin (from your changed files) will be overwritten with the latest ones from your theme/plugin repository.
 
-# Related information
-- ## [How to create a theme](https://github.com/robiso/wondercms/wiki/Create-theme-in-8-easy-steps)
-- ## [How to create a plugin](https://github.com/robiso/wondercms/wiki/Create-a-plugin)
+
+# How share your theme/plugin
+- Share your creation with our [community](https://www.wondercms.com/community).
+- If you're confident in your theme/plugin, you can create a pull request to the [official WonderCMS theme/plugins repository and CDN](https://github.com/robiso/wondercms-cdn-files) with your theme/plugin URL.
 
 
 # Example projects to fork/clone
