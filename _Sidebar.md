@@ -5,9 +5,10 @@
 * [[One step install]]
 * [[Requirements]]
 * [[5 file structure]]
-* [[List of hooks]]
-* [[List of all functions]]
-* [[All security features described]]
+* [[List of listeners/hooks]]
+* [[Create theme in 8 easy steps]]
+* [[Create a plugin]]
+* [[Security features described]]
 ***
 
 **Basic how to's**
