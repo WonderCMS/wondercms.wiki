@@ -1,9 +1,9 @@
-# Custom repositories are a way of creating and sharing themes/plugins
+## Custom repositories are a way of creating and sharing themes/plugins
 The "Custom repository" field in the `Settings->Themes` or `Settings->Plugins` also enables you to install a theme (or plugin) that is not listed in the official WonderCMS repository.
 
 **Repositories are used to serve your theme or plugin to other users.** There are some examples which can be copied at the bottom of this document with some more helpful links.
 
-## How to create a custom repository
+# How to create a custom repository
 As a plugin or theme maintainer, a few files must be provided for the theme/plugin to be correctly installed for WonderCMS users.
 
 - ## Custom theme repository requirements
@@ -37,6 +37,7 @@ Your theme/plugin should be now listed in the Settings -> Themes/Plugins section
 
 
 # How share your theme/plugin
+- After you've created a Custom repository as shown above, simply share the link.
 - Share your creation with our [community](https://www.wondercms.com/community).
 - If you're confident in your theme/plugin, you can create a pull request to the [official WonderCMS theme/plugins repository and CDN](https://github.com/robiso/wondercms-cdn-files) with your theme/plugin URL.
 
