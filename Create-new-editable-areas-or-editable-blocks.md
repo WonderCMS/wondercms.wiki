@@ -19,6 +19,8 @@
 ```
 <?php
 	function newEditableArea() {
+		global $Wcms;
+
 		// Check if the newEditableArea area is already exists, if not, create it
 		if (empty($Wcms->get('blocks','newEditableArea'))) {
 			$Wcms->set('blocks','newEditableArea', 'content', 'Your content here.');
@@ -43,10 +45,10 @@
 ```
 3. Save functions.php and the changes made.
 4. Open theme.php and paste `<?=newEditableArea()?>` anywhere you wish to display this new editable area.
-
-- You have now successfully created your first editable block called **newEditableArea** with the help of a function.
-- Use `<?= $Wcms->block('newEditableArea')?>` anywhere in your theme to display your static block.
-- You can remove the newEditableArea() function from functions.php since you don't need it any more and your editable block is already created.
+5. Visit your website.
+6. Once you've visited your website, the functions files will be called and your editable area is created.
+7. Remove `<?=newEditableArea()?>` from theme.php.
+8. Final step: `<?= $Wcms->block('newEditableArea')?>` anywhere in your theme.php to display your newly created editable area.
 
 
 # WonderCMS 2.7.0 and previous versions
