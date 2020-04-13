@@ -56,7 +56,7 @@
             "content": "<h3>About your website<\/h3>\n\n<p>Website description, photo, contact information, mini map or anything else.<\/p>\n<p>This blue editable area is visible on all pages.<\/p>"
         },
         "footer": {
-            "content": "&copy;2019 Your website"
+            "content": "&copy;2020 Your website"
         }
     }
 }
