@@ -9,6 +9,7 @@
 * [[Create theme in 8 easy steps]]
 * [[Create a plugin]]
 * [[Custom repositories]]
+* [[Translations]]
 * [[All security features described]]
 ***
 
