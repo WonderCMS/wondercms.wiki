@@ -27,6 +27,15 @@
 	<meta name="description" content="<?= $Wcms->page('description') ?>">
 	<meta name="keywords" content="<?= $Wcms->page('keywords') ?>">
 
+	<meta property="og:url" content="<?= $this->url() ?>" />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="<?= $Wcms->get('config', 'siteTitle') ?>" />
+	<meta property="og:title" content="<?= $Wcms->page('title') ?>" />
+	<meta name="twitter:site" content="<?= $this->url() ?>" />
+	<meta name="twitter:title" content="<?= $Wcms->get('config', 'siteTitle') ?> - <?= $Wcms->page('title') ?>" />
+	<meta name="twitter:description" content="<?= $Wcms->page('description') ?>" />
+
+
 	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 	<?= $Wcms->css()?>
 
@@ -44,7 +53,7 @@
 >  - `<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">` includes minimized Bootstrap CSS with SRI tag
 >  - `<?= $Wcms->css() ?>` includes the admin settings panel CSS
 >  - `<link rel="stylesheet" href=" <?= $Wcms->asset('css/style.css') ?> ">` includes your style.css
-
+> Other meta tags are used for improved Search Engine Optimization (SEO)
 
 ## 2. Right after starting `<body>`, insert the alerts and settings funcions.
 ```
@@ -66,11 +75,10 @@
 
 Link to homepage
 ```
-	<h1>
-		<a href="<?= $Wcms->url() ?>">Website home</a>
-	</h1>
+	<?= $Wcms->url() ?>">
+	<?= $Wcms->siteTitle() ?>
 ```
->  - `<?= $Wcms->url() ?>` returns each menu item as list item `<li><a href="//example.com/home">home</a></li>`
+>  - `<?= $Wcms->url() ?>` returns each menu item as list item `<li><a href="//example.com/home">home</a></li>` and `<?= $Wcms->siteTitle() ?>` returns the main website title.
 
 
 ## 4. Main website title
