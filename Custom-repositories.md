@@ -43,6 +43,9 @@ Your theme/plugin should be now listed in the Settings -> Themes/Plugins section
 
 
 # Example projects to fork/clone
-- ## [Start creating your theme by forking/copying the default theme](https://github.com/robiso/default)
+- ## [Start creating your theme by forking/copying the default theme called Essence](https://github.com/robiso/essence)
 - ## [Start your plugin by forking Simple blog](https://github.com/robiso/simple-blog/)
 
+
+# Troubleshooting
+- If you run into an error "Missing version file" when trying to add a custom repository, simply re-name your theme/plugin GitHub branch from "master" to "main" to fix the issue.
