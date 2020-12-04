@@ -6,6 +6,7 @@
 * [[Requirements]]
 * [[5 file structure]]
 * [[List of hooks]]
+* [[Included libraries]]
 * [[Create theme in 8 easy steps]]
 * [[Create a plugin]]
 * [[Custom repositories]]
