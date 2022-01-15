@@ -18,6 +18,7 @@
 * [[Backup all files]]
 * [[Change default login URL]]
 * [[Change default password]]
+* [[Create custom page template]]
 * [[Create new editable areas or editable blocks]]
 * [[Edit 404 page]]
 * [[Get data from database]]
