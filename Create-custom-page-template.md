@@ -5,8 +5,8 @@
 
 To make this easier, create a copy of your `theme.php` file and rename it to `home.php` or any other page that already exists (`example.php`)
 
-2. Replace CSS style with the one you wish to apply to the `home` or `example` page.
+2. Replace CSS style with the one you wish to apply to the `home` or `example` page and leave everything else as it, unless you also want to change the page structure.
 
 ***
-**IMPORTANT: Your custom page template will only load if your the page exists, and the slug is the same. Example slug: home will require a home.php file in your theme directory.**.
+**IMPORTANT: Your custom page template will only load if your the page exists and if the slug is the same. Example slug: `your-long-page` slug will have to have a file named `your-long-page.php` in your currently active theme directory**.
 ***
