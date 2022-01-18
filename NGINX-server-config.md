@@ -15,9 +15,10 @@ server {
 
         # rewrite url to make it pretty
         location / {
-            if (!-e $request_filename) {
-                rewrite ^/(.+)$ /index.php?page=$1 last;
-            }
+            try_files $uri $uri/ @rewrite;
+        }
+            location @rewrite {
+            rewrite ^/(.+)$ /index.php?page=$1 last;
         }
 
         # prevent access to database.js
