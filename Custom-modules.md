@@ -29,8 +29,8 @@ As a plugin or theme maintainer, a few files must be provided for the theme/plug
 }
 ```
 
-- ## Custom plugin repository requirements
-  Your plugin repository must include the following files:
+- ## Custom plugin module requirements
+  Your plugin module must include the following files:
   - **plugin-name.php** `contains your plugin code`
     - IMPORTANT: **plugin-name.php** must be the same as the plugin folder name
   - **preview.jpg** `compressed screenshot of your plugin`
@@ -53,24 +53,25 @@ As a plugin or theme maintainer, a few files must be provided for the theme/plug
 ```
 
 
-# Install module (theme or plugin) to your website
+# Installing module (theme or plugin) to your website
 After finishing creating a custom theme/plugin module, login to your website and open Settings -> Themes (or Plugins) and scroll to the bottom.
 
 Paste your wcms-modules.json URL (example: `https://raw.githubusercontent.com/yourUsername/theme-name/master/wcms-modules.json`) and click "Add".
 Your module (theme/plugin) should be now listed in the Settings -> Themes/Plugins section.
 
 # How to send a theme/plugin update to users or your website
-- Commit new changes to your theme/plugin files on Github.
+- Make new changes to your theme/plugin files.
 - Change the version file in the wcms-modules.json (eg: from 3.0.0 to 3.0.1) after you've confirmed everything is working.
 - Users will receive an "Update" notification in their Settings panel.
   - This will happen either after 24 hours OR when the users manually click the "Check for updates" button in the Settings panel.
-- When "Update" is clicked, all the users existing theme/plugin (from your changed files) will be overwritten with the latest ones from your theme/plugin repository.
+- When "Update" is clicked, all the users existing theme/plugin (from your changed files) will be overwritten with the latest ones from your theme/plugin changes.
 
 
 # How share your theme/plugin
 - After you've created a Custom module as shown above, simply share the link.
 - Share your creation with our [community](https://www.wondercms.com/community).
 - If you're confident in your module, you can create a pull request to the [official WonderCMS theme/plugins repository and CDN](https://github.com/robiso/wondercms-cdn-files) with your theme/plugin URL.
+  - Pull requests can be made to the themes-list.json or the plugins-list.json.
 
 
 # Example projects to fork/clone
