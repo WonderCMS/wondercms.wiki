@@ -30,10 +30,6 @@ server {
             return 403;
         }
 
-        location ~ wcms-modules.json {
-            return 403;
-        }
-
         location ~ custom-modules.json {
             return 403;
         }
