@@ -1,12 +1,12 @@
 ## Custom modules are a way of adding, creating and sharing themes/plugins (modules)
 The "Custom modules" field in the `Settings->Themes` or `Settings->Plugins` also enables you to install a theme (or plugin) that is not listed in the official WonderCMS repository.
 
-**Custom modiles can be used to serve your theme or plugin to other users.** There are some examples which can be copied at the bottom of this document with some more helpful links.
+**Custom modules can be used to serve your theme or plugin to other users.** There are some examples which can be copied at the bottom of this document with some more helpful links.
 
 # How to create a custom module
 As a plugin or theme maintainer, a few files must be provided for the theme/plugin to be correctly installed for WonderCMS users.
 
-- ## Custom theme module/repository requirements
+- ## Custom theme module requirements
   Your theme module must include the following files:
   - **theme.php** `contains your theme and all WonderCMS theme elements`
   - **style.css** `must be inside a /css folder`
