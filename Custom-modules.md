@@ -1,10 +1,10 @@
 ## Custom modules are a way of adding, creating and sharing themes/plugins (modules)
 The "Custom modules" field in the `Settings->Themes` or `Settings->Plugins` also enables you to install a theme (or plugin) that is not listed in the official WonderCMS repository.
 
-**Custom modules can be used to serve your theme or plugin to other users.** There are some examples which can be copied at the bottom of this document with some more helpful links.
+**Custom modules can be used to serve your theme or plugin to other users.** There are some full project examples which can be copied at the bottom of this document with some more helpful links.
 
 # How to create a custom module
-As a plugin or theme maintainer, a few files must be provided for the theme/plugin to be correctly installed for WonderCMS users.
+As a plugin or theme maintainer, a few files must be provided for these modules to be correctly installed for WonderCMS users.
 
 - ## Custom theme module requirements
   Your theme module must include the following files:
@@ -54,17 +54,17 @@ As a plugin or theme maintainer, a few files must be provided for the theme/plug
 
 
 # Installing module (theme or plugin) to your website
-After finishing creating a custom theme/plugin module, login to your website and open Settings -> Themes (or Plugins) and scroll to the bottom.
+After finishing creating a custom theme/plugin module, login to your website and open Settings -> Themes or Plugins and scroll to the bottom.
 
-Paste your wcms-modules.json URL (example: `https://raw.githubusercontent.com/yourUsername/theme-name/master/wcms-modules.json`) and click "Add".
-Your module (theme/plugin) should be now listed in the Settings -> Themes/Plugins section.
+Paste your full wcms-modules.json URL (example: `https://raw.githubusercontent.com/yourUsername/theme-name/master/wcms-modules.json`) and click "Add".
+Your module (theme/plugin) should be now listed in the Settings -> Themes/Plugins section. Reopen settings to install it.
 
 # How to send a theme/plugin update to users or your website
 - Make new changes to your theme/plugin files.
 - Change the version file in the wcms-modules.json (eg: from 3.0.0 to 3.0.1) after you've confirmed everything is working.
 - Users will receive an "Update" notification in their Settings panel.
-  - This will happen either after 24 hours OR when the users manually click the "Check for updates" button in the Settings panel.
-- When "Update" is clicked, all the users existing theme/plugin (from your changed files) will be overwritten with the latest ones from your theme/plugin changes.
+  - This will happen either after 24 hours after logging in OR when the users manually click the "Check for updates" button in the Settings panel.
+- When "Update" is clicked, the users existing theme/plugin (from your changed files) will be overwritten with the latest ones from your theme/plugin changes.
 
 
 # How share your theme/plugin
