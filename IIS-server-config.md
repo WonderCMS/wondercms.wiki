@@ -28,11 +28,6 @@ If you have other configs in your web.config, you can simply copy/paste the spec
                     <conditions logicalGrouping="MatchAll" trackAllCaptures="false" />
                     <action type="Rewrite" url="/-" />
                 </rule>
-                <rule name="rule block browse customCache">
-                    <match url="custom-modules.json" />
-                    <conditions logicalGrouping="MatchAll" trackAllCaptures="false" />
-                    <action type="Rewrite" url="/-" />
-                </rule>
                 <rule name="Allow plugin" stopProcessing="true">
                     <match url="plugins/" />
                     <conditions logicalGrouping="MatchAll" trackAllCaptures="false" />
