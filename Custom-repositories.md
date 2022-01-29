@@ -1,4 +1,5 @@
-# This page is obsolete. New documentation can be found here: https://github.com/robiso/wondercms/wiki/Custom-modules
+# This page is deprecated. New documentation can be found here: https://github.com/robiso/wondercms/wiki/Custom-modules
+---- 
 
 ## Custom repositories are a way of adding, creating and sharing themes/plugins
 The "Custom repository" field in the `Settings->Themes` or `Settings->Plugins` also enables you to install a theme (or plugin) that is not listed in the official WonderCMS repository.
