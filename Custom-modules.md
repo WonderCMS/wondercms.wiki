@@ -57,7 +57,9 @@ Note: Leave the first `version: 1` at the top **as it is**, it is used for readi
 # Installing module (theme or plugin) to your website
 After finishing creating a custom theme/plugin module, login to your website and open Settings -> Themes or Plugins and scroll to the bottom.
 
-Paste your full wcms-modules.json URL (example: `https://raw.githubusercontent.com/yourUsername/theme-name/master/wcms-modules.json`) and click "Add".
+Paste your full wcms-modules.json URL
+- example: `https://raw.githubusercontent.com/yourUsername/theme-name/master/wcms-modules.json`)
+and click "Add".
 Your module (theme/plugin) should be now listed in the Settings -> Themes/Plugins section. Reopen settings to install it.
 
 # How to send a theme/plugin update to users or your website
