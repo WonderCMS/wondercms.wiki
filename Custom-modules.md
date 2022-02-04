@@ -20,7 +20,7 @@ As a plugin or theme maintainer, a few files must be provided for these modules 
         "theme-name": {
             "name": "Name of your theme",
             "repo": "https://github.com/yourUsername/theme-name/tree/master",
-            "zip": "https://github.com/yourUsename/theme-name/archive/refs/heads/master.zip",
+            "zip": "https://github.com/yourUsename/theme-name/archive/master.zip",
             "summary": "My sample theme",
             "version": "2.0.0",
             "image": "https://raw.githubusercontent.com/yourUsername/theme-name/master/preview.jpg"
@@ -44,7 +44,7 @@ Note: Leave the first `version: 1` at the top **as it is**, it is used for readi
         "plugin-name": {
             "name": "Name of your plugin",
             "repo": "https://github.com/yourUsername/plugin-name/tree/master",
-            "zip": "https://github.com/yourUsename/plugin-name/archive/refs/heads/master.zip",
+            "zip": "https://github.com/yourUsename/plugin-name/archive/master.zip",
             "summary": "My sample plugin",
             "version": "2.0.0",
             "image": "https://raw.githubusercontent.com/yourUsername/plugin-name/master/preview.jpg"
