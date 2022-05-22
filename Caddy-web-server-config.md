@@ -15,4 +15,11 @@ example.com {
 }
 ```
 
+The code above replicates Apache's htaccess functionality with the power of your Caddy server config. Since Caddy doesn't have the "traditional" htaccess file, this is necessary to make WonderCMS work properly.
+
+***
+**NOTE: The code above is required to deny access to database.js, cache.json and make clean URL's which are SEO friendly.**
+***
+
+
 Thanks to [Prophet-Phoenix](https://github.com/Prophet-Phoenix) and [francislavoie](https://github.com/francislavoie).
