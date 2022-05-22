@@ -15,4 +15,4 @@ example.com {
 }
 ```
 
-Thanks to [Prophet-Phoenix](https://github.com/Prophet-Phoenix) and @[francislavoie](https://github.com/francislavoie).
+Thanks to [Prophet-Phoenix](https://github.com/Prophet-Phoenix) and [francislavoie](https://github.com/francislavoie).
