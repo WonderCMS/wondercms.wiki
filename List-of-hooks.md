@@ -22,7 +22,7 @@
 ## Plugin example: [hits counter](https://github.com/robiso/hits-counter/blob/master/hits-counter.php)
 
 ## How do I make my plugin downloadable by others?
-- A few simple steps with the help of [Custom repositories](https://github.com/robiso/wondercms/wiki/Custom-repositories)
+- A few simple steps with the help of [Custom modules](https://github.com/robiso/wondercms/wiki/Custom-modules)
 
 # WonderCMS 2.7.0 and older versions
 ### List of available hooks/listeners
