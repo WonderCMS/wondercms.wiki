@@ -11,7 +11,7 @@
 
 
 ## How share theme
-- A few simple steps with the help of [Custom repositories](https://github.com/robiso/wondercms/wiki/Custom-repositories).
+- A few simple steps with the help of [Custom modules](https://github.com/robiso/wondercms/wiki/Custom-modules).
 
 # Theme quick start
 ## 1. Starting with a simple few tags between your `<head> </head>` in theme.php
@@ -137,4 +137,4 @@ Link to homepage
 ## Your first theme is ready!
 
 # Share theme
-- By using [Custom repositories](https://github.com/robiso/wondercms/wiki/Custom-repositories), you can share, update and easily maintain your theme.
+- By using [Custom modules](https://github.com/robiso/wondercms/wiki/Custom-modules), you can share, update and easily maintain your theme.
