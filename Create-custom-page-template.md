@@ -10,3 +10,22 @@ To make this easier, create a copy of your `theme.php` file and rename it to `ho
 ***
 **IMPORTANT: Your custom page template will only load if your the page exists and if the slug is the same. Example slug: `your-long-page` slug will have to have a file named `your-long-page.php` in your currently active theme directory**.
 ***
+
+# Solution 2 provided by ctuxboy
+- This solution comes in handy if you need a custom page template for each employee.
+  - The thread with the provided solution can be found here: https://www.wondercms.com/community/viewtopic.php?p=7010#p7010
+
+```
+<?php
+  // get current $dir
+  $dir = pathinfo($Wcms->getCurrentPageUrl(), PATHINFO_DIRNAME);
+  $pattern = '/employees/';
+
+  // if 'medewerkers' in the url => profile-page-layout ELSE default layout
+  if (preg_match($pattern, $dir)) {
+    echo 'EMPLOYEE PAGE!'; // add here your specific template/layout
+  } else {
+    echo 'DEFAULT PAGE!'; // default template/layout
+  }
+?>
+```
