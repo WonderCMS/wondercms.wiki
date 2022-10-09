@@ -21,7 +21,7 @@ To make this easier, create a copy of your `theme.php` file and rename it to `ho
   $dir = pathinfo($Wcms->getCurrentPageUrl(), PATHINFO_DIRNAME);
   $pattern = '/employees/';
 
-  // if 'medewerkers' in the url => profile-page-layout ELSE default layout
+  // if 'employees' in the url => profile-page-layout ELSE default layout
   if (preg_match($pattern, $dir)) {
     echo 'EMPLOYEE PAGE!'; // add here your specific template/layout
   } else {
