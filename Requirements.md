@@ -1,4 +1,4 @@
-- PHP 7.2 or greater
+- PHP 7.4 or greater
   - cURL extension (for local servers, install a certificate to avoid the [persistent "Update" message error](https://github.com/robiso/wondercms/wiki/Persistent-%22New-WonderCMS-update-available%22-message#why-does-the-update-message-appear))
   - mbstring extension
   - ZIP extension
