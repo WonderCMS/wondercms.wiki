@@ -6,7 +6,7 @@ WonderCMS makes two verifications:
 
 
 ### Possible causes and solutions
-1. You are running WonderCMS on a local computer and cURL does have a certificate.
+1. You are running WonderCMS on a local computer and cURL does not have a certificate.
    - Solution: install a certificate on your local computer: https://stackoverflow.com/questions/14987857/what-exactly-is-cacert-pem-for
 2. Your hosting package does not meet the minimum WonderCMS requirements (https://github.com/robiso/wondercms/wiki/Requirements)
    - Solution: ensure your hosting package has everything provider or use our hosting partner solution https://www.wondercms.com/hosting
