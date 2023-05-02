@@ -41,12 +41,12 @@
 * [[Theme tags]]
 * [[Update theme to work with WonderCMS 2.0.0]]
 * [[Update theme to work with WonderCMS 3.0.0]]
-* Share your themes with [[Custom repositories]]
+* Share your themes with [[Custom modules]]
 ***
 
 **Plugins**
 * Quick intro on creating plugins and [[List of hooks]]
-* Share your plugin with simply with [[Custom repositories]]
+* Share your plugin with simply with [[Custom modules]]
 ***
 
 **Security**
