@@ -1,4 +1,6 @@
-# WonderCMS documentation
+# [Docs moved to new location](https://www.wondercms.com/docs/)
+
+## Old WonderCMS documentation
     Use the quick links on your right to start reading up on WonderCMS.
     Start with some simple do's and don'ts listed below.
 
